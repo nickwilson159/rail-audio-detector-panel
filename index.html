@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Railroad Radio Audio — Blind Detector Listening Test</title>
+<style>
+  :root {
+    --bg: #0f1115; --panel: #171a21; --panel-2: #1f2430; --border: #2c3342;
+    --text: #e8ecf2; --muted: #98a2b3; --accent: #4f8cff; --accent-2: #22c55e; --warn: #f59e0b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 20px; }
+  h1 { margin: 0 0 6px; font-size: 1.55rem; }
+  .sub { color: var(--muted); font-size: 0.94rem; margin: 0; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin-bottom: 16px; }
+  .guide { font-size: 0.92rem; color: #cfd6e2; }
+  .guide ul { margin: 8px 0 0; padding-left: 20px; }
+  .guide li { margin: 4px 0; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .tab { background: var(--panel); border: 1px solid var(--border); color: var(--text); padding: 8px 12px; border-radius: 8px; cursor: pointer; font-size: 0.9rem; display: flex; align-items: center; gap: 6px; }
+  .tab.active { border-color: var(--accent); background: #1a253a; }
+  .tab .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border); }
+  .tab.done .dot { background: var(--accent-2); }
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .mode-bar { display: flex; gap: 6px; background: var(--panel-2); padding: 4px; border-radius: 8px; border: 1px solid var(--border); }
+  .mode-btn { background: transparent; border: none; color: var(--muted); padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
+  .mode-btn.active { background: var(--accent); color: #fff; font-weight: 600; }
+  .letters { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin: 16px 0; }
+  @media (max-width: 600px) { .letters { grid-template-columns: repeat(3, 1fr); } }
+  .lbtn { background: var(--panel-2); border: 2px solid var(--border); color: var(--text); padding: 14px 8px; border-radius: 10px; font-size: 1.15rem; font-weight: 700; cursor: pointer; transition: 0.12s; }
+  .lbtn:hover { border-color: #5a6a85; }
+  .lbtn.active { border-color: var(--accent); background: #1b2b4a; color: #fff; box-shadow: 0 0 0 2px rgba(79,140,255,0.25); }
+  .lbtn.picked::after { content: " ★"; color: var(--accent-2); font-size: 0.9rem; }
+  .transport { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+  .play-btn { background: var(--accent); border: none; color: #fff; padding: 10px 18px; border-radius: 8px; font-weight: 600; cursor: pointer; min-width: 96px; }
+  .play-btn:disabled { opacity: 0.5; cursor: wait; }
+  input[type=range] { flex: 1; accent-color: var(--accent); cursor: pointer; }
+  .time { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.88rem; min-width: 92px; text-align: right; }
+  .status { font-size: 0.85rem; color: var(--muted); margin-top: 8px; min-height: 1.2em; }
+  .feedback { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); }
+  @media (max-width: 640px) { .feedback { grid-template-columns: 1fr; } }
+  label { display: block; font-size: 0.84rem; color: var(--muted); margin-bottom: 4px; }
+  select, textarea, input[type=text] { width: 100%; background: var(--panel-2); border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: 8px 10px; font-family: inherit; font-size: 0.92rem; }
+  textarea { min-height: 70px; resize: vertical; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+  .btn { background: var(--panel-2); border: 1px solid var(--border); color: var(--text); padding: 10px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+  .btn.primary { background: var(--accent-2); border-color: var(--accent-2); color: #08120c; }
+  .btn:hover { filter: brightness(1.08); }
+  .kbd { display: inline-block; padding: 1px 6px; border: 1px solid var(--border); border-radius: 4px; font-size: 0.78rem; color: var(--muted); background: var(--panel-2); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Railroad Radio Audio — Blind Weak-Detector Listening Test</h1>
+    <p class="sub">7 real VHF FM defect-detector transmissions · 6 blind processing options (A–F) per detector · Randomized independently on every page</p>
+  </header>
+
+  <div class="card guide">
+    <strong>How to audition:</strong>
+    <ul>
+      <li>All clips come from raw sound-card captures passed through the exact live stream codec (32 kbps mono Opus). No model names are shown.</li>
+      <li>Press <strong>Play</strong>, then click <strong>A–F</strong> (or press keys <span class="kbd">A</span>–<span class="kbd">F</span> / <span class="kbd">1</span>–<span class="kbd">6</span>, <span class="kbd">Space</span> to play/pause) to switch <em>seamlessly at the exact same timestamp</em>.</li>
+      <li><strong>Goal:</strong> Find which option sounds the most <strong>natural</strong> while making weak detector digits and words <strong>easier and more pleasant to listen to</strong>. Watch out for muffled voices, swallowed syllables/numbers, warbling, or harsh bursts.</li>
+      <li>Start in <strong>Level-Matched</strong> mode (equalized average level), then toggle <strong>Fixed Volume</strong> to check real level balance.</li>
+      <li>When finished, click <strong>Copy My Results</strong> below and send them back to Nick!</li>
+    </ul>
+  </div>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="card" id="playerCard">
+    <div class="row">
+      <div>
+        <h2 id="pageTitle" style="margin:0;font-size:1.2rem;">Loading…</h2>
+        <div id="pageDesc" class="sub"></div>
+      </div>
+      <div class="mode-bar" title="Toggle between approximate RMS level-match and fixed output level">
+        <button class="mode-btn active" id="modeMatch">Level-Matched</button>
+        <button class="mode-btn" id="modeFixed">Fixed Volume</button>
+      </div>
+    </div>
+
+    <div class="letters" id="letters"></div>
+
+    <div class="transport">
+      <button class="play-btn" id="playBtn" disabled>Loading…</button>
+      <input type="range" id="seek" min="0" max="1000" value="0" step="1">
+      <div class="time" id="timeLbl">0:00 / 0:00</div>
+    </div>
+    <div class="status" id="statusLbl">Loading lossless clips for seamless switching…</div>
+
+    <div class="feedback">
+      <div>
+        <label for="pickBest">Best overall (natural + easy to listen to)</label>
+        <select id="pickBest">
+          <option value="">— Select —</option>
+          <option value="A">A</option><option value="B">B</option><option value="C">C</option>
+          <option value="D">D</option><option value="E">E</option><option value="F">F</option>
+          <option value="Tie / No clear winner">Tie / No clear winner</option>
+        </select>
+      </div>
+      <div>
+        <label for="pickWorst">Worst / most distracting (optional)</label>
+        <select id="pickWorst">
+          <option value="">— Optional —</option>
+          <option value="A">A</option><option value="B">B</option><option value="C">C</option>
+          <option value="D">D</option><option value="E">E</option><option value="F">F</option>
+        </select>
+      </div>
+      <div style="grid-column:1/-1;">
+        <label for="notes">Notes (optional — e.g. "B clearest digits, D sounds muffled, C too hissy")</label>
+        <textarea id="notes" placeholder="What stood out? Any lost numbers, muffling, warble, or fatigue?"></textarea>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="actions">
+      <div style="flex:1;min-width:200px;">
+        <label for="listenerName">Your name / handle &amp; headphones/speakers (optional)</label>
+        <input type="text" id="listenerName" placeholder="e.g. Alex — HD650 headphones">
+      </div>
+      <div style="display:flex;gap:8px;align-items:flex-end;margin-top:18px;">
+        <button class="btn" id="prevBtn">← Previous</button>
+        <button class="btn" id="nextBtn">Next →</button>
+        <button class="btn primary" id="copyBtn">Copy My Results</button>
+      </div>
+    </div>
+    <div class="status" id="copyStatus"></div>
+  </div>
+</div>
+
+<script>
+const STORAGE_KEY = 'rail_detector_blind_v1';
+let DATA = null;
+let curPage = 0;
+let curLetter = 'A';
+let mode = 'match'; // 'match' | 'fixed'
+let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"listener":"","pages":{}}');
+
+let ctx = null;
+let buffers = {}; // slug -> { letter -> AudioBuffer }
+let activeSources = {}; // letter -> { src, gain }
+let playing = false;
+let startCtxTime = 0;
+let offsetSec = 0;
+let rafId = null;
+
+function ensureCtx() {
+  if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+  if (ctx.state === 'suspended') ctx.resume();
+}
+
+function saveState() { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+function fmt(s) {
+  s = Math.max(0, s || 0);
+  const m = Math.floor(s / 60), r = Math.floor(s % 60);
+  return m + ':' + String(r).padStart(2, '0');
+}
+
+function stopAudio(keepOffset = true) {
+  if (playing && ctx) {
+    if (keepOffset) offsetSec = Math.min(DATA.pages[curPage].duration_s, offsetSec + (ctx.currentTime - startCtxTime));
+  }
+  for (const k of Object.keys(activeSources)) {
+    try { activeSources[k].src.stop(); } catch (_) {}
+  }
+  activeSources = {};
+  playing = false;
+  if (rafId) cancelAnimationFrame(rafId);
+  document.getElementById('playBtn').textContent = 'Play';
+}
+
+function applyGains() {
+  const page = DATA.pages[curPage];
+  if (!ctx) return;
+  const now = ctx.currentTime;
+  for (const v of page.variants) {
+    const node = activeSources[v.letter];
+    if (!node) continue;
+    const g = (v.letter === curLetter) ? (mode === 'match' ? v.match_gain : 1.0) : 0.0;
+    node.gain.gain.setTargetAtTime(g, now, 0.008);
+  }
+}
+
+function startAudio() {
+  ensureCtx();
+  const page = DATA.pages[curPage];
+  const pbufs = buffers[page.id];
+  if (!pbufs) return;
+  stopAudio(false);
+  if (offsetSec >= page.duration_s - 0.05) offsetSec = 0;
+  startCtxTime = ctx.currentTime + 0.02;
+  for (const v of page.variants) {
+    const src = ctx.createBufferSource();
+    src.buffer = pbufs[v.letter];
+    const gain = ctx.createGain();
+    const g = (v.letter === curLetter) ? (mode === 'match' ? v.match_gain : 1.0) : 0.0;
+    gain.gain.setValueAtTime(g, ctx.currentTime);
+    src.connect(gain).connect(ctx.destination);
+    src.start(startCtxTime, offsetSec);
+    if (v.letter === 'A') {
+      src.onended = () => {
+        if (playing && (ctx.currentTime - startCtxTime + offsetSec) >= page.duration_s - 0.1) {
+          offsetSec = 0;
+          stopAudio(false);
+          updateTimeUI(0);
+        }
+      };
+    }
+    activeSources[v.letter] = { src, gain };
+  }
+  playing = true;
+  document.getElementById('playBtn').textContent = 'Pause';
+  tick();
+}
+
+function tick() {
+  if (!playing) return;
+  const page = DATA.pages[curPage];
+  const t = Math.min(page.duration_s, Math.max(0, offsetSec + (ctx.currentTime - startCtxTime)));
+  updateTimeUI(t);
+  rafId = requestAnimationFrame(tick);
+}
+
+function updateTimeUI(t) {
+  const dur = DATA.pages[curPage].duration_s;
+  document.getElementById('seek').value = Math.round((t / dur) * 1000);
+  document.getElementById('timeLbl').textContent = fmt(t) + ' / ' + fmt(dur);
+}
+
+async function loadPageAudio(page) {
+  if (buffers[page.id]) return;
+  ensureCtx();
+  document.getElementById('playBtn').disabled = true;
+  document.getElementById('playBtn').textContent = 'Loading…';
+  document.getElementById('statusLbl').textContent = 'Decoding 6 lossless clips for instant A–F switching…';
+  const map = {};
+  await Promise.all(page.variants.map(async v => {
+    const resp = await fetch(v.src);
+    const ab = await resp.arrayBuffer();
+    map[v.letter] = await ctx.decodeAudioData(ab);
+  }));
+  buffers[page.id] = map;
+}
+
+function renderTabs() {
+  const el = document.getElementById('tabs');
+  el.innerHTML = '';
+  DATA.pages.forEach((p, i) => {
+    const b = document.createElement('button');
+    const saved = state.pages[p.id] || {};
+    b.className = 'tab' + (i === curPage ? ' active' : '') + (saved.best ? ' done' : '');
+    b.innerHTML = `<span class="dot"></span>${p.title}`;
+    b.onclick = () => selectPage(i);
+    el.appendChild(b);
+  });
+}
+
+function renderLetters() {
+  const page = DATA.pages[curPage];
+  const saved = state.pages[page.id] || {};
+  const el = document.getElementById('letters');
+  el.innerHTML = '';
+  for (const v of page.variants) {
+    const b = document.createElement('button');
+    b.className = 'lbtn' + (v.letter === curLetter ? ' active' : '') + (saved.best === v.letter ? ' picked' : '');
+    b.textContent = v.letter;
+    b.onclick = () => {
+      curLetter = v.letter;
+      renderLetters();
+      if (playing) applyGains();
+      else if (buffers[page.id]) startAudio();
+    };
+    el.appendChild(b);
+  }
+}
+
+async function selectPage(i) {
+  stopAudio(false);
+  curPage = i;
+  curLetter = 'A';
+  offsetSec = 0;
+  const page = DATA.pages[curPage];
+  document.getElementById('pageTitle').textContent = `${page.title} of ${DATA.pages.length}`;
+  document.getElementById('pageDesc').textContent = page.description;
+  const saved = state.pages[page.id] || {};
+  document.getElementById('pickBest').value = saved.best || '';
+  document.getElementById('pickWorst').value = saved.worst || '';
+  document.getElementById('notes').value = saved.notes || '';
+  renderTabs();
+  renderLetters();
+  updateTimeUI(0);
+  document.getElementById('prevBtn').disabled = curPage === 0;
+  document.getElementById('nextBtn').disabled = curPage === DATA.pages.length - 1;
+  try {
+    await loadPageAudio(page);
+    if (DATA.pages[curPage].id === page.id) {
+      document.getElementById('playBtn').disabled = false;
+      document.getElementById('playBtn').textContent = 'Play';
+      document.getElementById('statusLbl').textContent = 'Ready — click Play or press any letter A–F to audition seamlessly.';
+    }
+  } catch (e) {
+    document.getElementById('statusLbl').textContent = 'Audio load error: ' + e.message;
+  }
+}
+
+function savePageFeedback() {
+  const page = DATA.pages[curPage];
+  state.pages[page.id] = {
+    best: document.getElementById('pickBest').value,
+    worst: document.getElementById('pickWorst').value,
+    notes: document.getElementById('notes').value.trim(),
+    mode_at_save: mode,
+  };
+  saveState();
+  renderTabs();
+  renderLetters();
+}
+
+document.getElementById('playBtn').onclick = () => { if (playing) stopAudio(true); else startAudio(); };
+document.getElementById('seek').oninput = (e) => {
+  const dur = DATA.pages[curPage].duration_s;
+  offsetSec = (Number(e.target.value) / 1000) * dur;
+  updateTimeUI(offsetSec);
+  if (playing) startAudio();
+};
+document.getElementById('modeMatch').onclick = () => {
+  mode = 'match';
+  document.getElementById('modeMatch').classList.add('active');
+  document.getElementById('modeFixed').classList.remove('active');
+  applyGains();
+};
+document.getElementById('modeFixed').onclick = () => {
+  mode = 'fixed';
+  document.getElementById('modeFixed').classList.add('active');
+  document.getElementById('modeMatch').classList.remove('active');
+  applyGains();
+};
+['pickBest', 'pickWorst', 'notes'].forEach(id => document.getElementById(id).addEventListener('input', savePageFeedback));
+document.getElementById('listenerName').value = state.listener || '';
+document.getElementById('listenerName').addEventListener('input', (e) => { state.listener = e.target.value; saveState(); });
+document.getElementById('prevBtn').onclick = () => { if (curPage > 0) selectPage(curPage - 1); };
+document.getElementById('nextBtn').onclick = () => { if (curPage < DATA.pages.length - 1) selectPage(curPage + 1); };
+
+document.getElementById('copyBtn').onclick = async () => {
+  const lines = [
+    `Railroad Radio Blind Detector Test (${DATA.pack_id})`,
+    `Listener: ${state.listener || '(unspecified)'}`,
+    `Date: ${new Date().toISOString().slice(0, 16)}Z`,
+    '',
+  ];
+  for (const p of DATA.pages) {
+    const s = state.pages[p.id] || {};
+    lines.push(`${p.title} (${p.id}): Best=${s.best || '-'} | Worst=${s.worst || '-'}${s.notes ? ' | Notes: ' + s.notes : ''}`);
+  }
+  const text = lines.join('\n');
+  try {
+    await navigator.clipboard.writeText(text);
+    document.getElementById('copyStatus').textContent = 'Copied results to clipboard! Paste them into a message to Nick.';
+  } catch (_) {
+    prompt('Copy your results below:', text);
+  }
+};
+
+document.addEventListener('keydown', (e) => {
+  if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+  if (e.code === 'Space') { e.preventDefault(); document.getElementById('playBtn').click(); }
+  const k = e.key.toUpperCase();
+  const map = {'1':'A','2':'B','3':'C','4':'D','5':'E','6':'F','A':'A','B':'B','C':'C','D':'D','E':'E','F':'F'};
+  if (map[k]) {
+    curLetter = map[k];
+    renderLetters();
+    if (playing) applyGains(); else if (buffers[DATA.pages[curPage].id]) startAudio();
+  }
+});
+
+fetch('data.json').then(r => r.json()).then(d => { DATA = d; selectPage(0); });
+</script>
+</body>
+</html>
