@@ -1,0 +1,278 @@
+{
+  "pack_id": "savannah-weak-detectors-20261203-v5",
+  "pages": [
+    {
+      "id": "detector-01",
+      "index": 1,
+      "title": "Detector 1",
+      "description": "Very weak distant detector (different voice/phrasing)",
+      "duration_s": 17.24,
+      "variants": [
+        {
+          "letter": "A",
+          "src": "audio/detector-01/a.flac",
+          "match_gain": 0.355222,
+          "match_db": -8.99
+        },
+        {
+          "letter": "B",
+          "src": "audio/detector-01/b.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "letter": "C",
+          "src": "audio/detector-01/c.flac",
+          "match_gain": 0.493515,
+          "match_db": -6.134
+        },
+        {
+          "letter": "D",
+          "src": "audio/detector-01/d.flac",
+          "match_gain": 0.493515,
+          "match_db": -6.134
+        },
+        {
+          "letter": "E",
+          "src": "audio/detector-01/e.flac",
+          "match_gain": 0.577896,
+          "match_db": -4.763
+        }
+      ]
+    },
+    {
+      "id": "detector-02",
+      "index": 2,
+      "title": "Detector 2",
+      "description": "Very weak distant detector",
+      "duration_s": 20.38,
+      "variants": [
+        {
+          "letter": "A",
+          "src": "audio/detector-02/a.flac",
+          "match_gain": 0.778664,
+          "match_db": -2.173
+        },
+        {
+          "letter": "B",
+          "src": "audio/detector-02/b.flac",
+          "match_gain": 0.622444,
+          "match_db": -4.118
+        },
+        {
+          "letter": "C",
+          "src": "audio/detector-02/c.flac",
+          "match_gain": 0.766479,
+          "match_db": -2.31
+        },
+        {
+          "letter": "D",
+          "src": "audio/detector-02/d.flac",
+          "match_gain": 0.766479,
+          "match_db": -2.31
+        },
+        {
+          "letter": "E",
+          "src": "audio/detector-02/e.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-03",
+      "index": 3,
+      "title": "Detector 3",
+      "description": "Weak detector with FM static bursts",
+      "duration_s": 21.66,
+      "variants": [
+        {
+          "letter": "A",
+          "src": "audio/detector-03/a.flac",
+          "match_gain": 0.537217,
+          "match_db": -5.397
+        },
+        {
+          "letter": "B",
+          "src": "audio/detector-03/b.flac",
+          "match_gain": 0.692867,
+          "match_db": -3.187
+        },
+        {
+          "letter": "C",
+          "src": "audio/detector-03/c.flac",
+          "match_gain": 0.693825,
+          "match_db": -3.175
+        },
+        {
+          "letter": "D",
+          "src": "audio/detector-03/d.flac",
+          "match_gain": 0.692867,
+          "match_db": -3.187
+        },
+        {
+          "letter": "E",
+          "src": "audio/detector-03/e.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-04",
+      "index": 4,
+      "title": "Detector 4",
+      "description": "Weak far-corridor detector",
+      "duration_s": 22.08,
+      "variants": [
+        {
+          "letter": "A",
+          "src": "audio/detector-04/a.flac",
+          "match_gain": 0.814517,
+          "match_db": -1.782
+        },
+        {
+          "letter": "B",
+          "src": "audio/detector-04/b.flac",
+          "match_gain": 0.639808,
+          "match_db": -3.879
+        },
+        {
+          "letter": "C",
+          "src": "audio/detector-04/c.flac",
+          "match_gain": 0.812737,
+          "match_db": -1.801
+        },
+        {
+          "letter": "D",
+          "src": "audio/detector-04/d.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "letter": "E",
+          "src": "audio/detector-04/e.flac",
+          "match_gain": 0.814517,
+          "match_db": -1.782
+        }
+      ]
+    },
+    {
+      "id": "detector-05",
+      "index": 5,
+      "title": "Detector 5",
+      "description": "Moderately weak detector",
+      "duration_s": 19.22,
+      "variants": [
+        {
+          "letter": "A",
+          "src": "audio/detector-05/a.flac",
+          "match_gain": 0.818748,
+          "match_db": -1.737
+        },
+        {
+          "letter": "B",
+          "src": "audio/detector-05/b.flac",
+          "match_gain": 0.818748,
+          "match_db": -1.737
+        },
+        {
+          "letter": "C",
+          "src": "audio/detector-05/c.flac",
+          "match_gain": 0.754658,
+          "match_db": -2.445
+        },
+        {
+          "letter": "D",
+          "src": "audio/detector-05/d.flac",
+          "match_gain": 0.819125,
+          "match_db": -1.733
+        },
+        {
+          "letter": "E",
+          "src": "audio/detector-05/e.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-06",
+      "index": 6,
+      "title": "Detector 6",
+      "description": "Moderately weak detector (with speed readout)",
+      "duration_s": 21.48,
+      "variants": [
+        {
+          "letter": "A",
+          "src": "audio/detector-06/a.flac",
+          "match_gain": 0.842849,
+          "match_db": -1.485
+        },
+        {
+          "letter": "B",
+          "src": "audio/detector-06/b.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "letter": "C",
+          "src": "audio/detector-06/c.flac",
+          "match_gain": 0.842558,
+          "match_db": -1.488
+        },
+        {
+          "letter": "D",
+          "src": "audio/detector-06/d.flac",
+          "match_gain": 0.842558,
+          "match_db": -1.488
+        },
+        {
+          "letter": "E",
+          "src": "audio/detector-06/e.flac",
+          "match_gain": 0.756484,
+          "match_db": -2.424
+        }
+      ]
+    },
+    {
+      "id": "detector-07",
+      "index": 7,
+      "title": "Detector 7",
+      "description": "Moderately weak detector with FM clicks (different voice/phrasing)",
+      "duration_s": 20.74,
+      "variants": [
+        {
+          "letter": "A",
+          "src": "audio/detector-07/a.flac",
+          "match_gain": 0.660922,
+          "match_db": -3.597
+        },
+        {
+          "letter": "B",
+          "src": "audio/detector-07/b.flac",
+          "match_gain": 0.730214,
+          "match_db": -2.731
+        },
+        {
+          "letter": "C",
+          "src": "audio/detector-07/c.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "letter": "D",
+          "src": "audio/detector-07/d.flac",
+          "match_gain": 0.729962,
+          "match_db": -2.734
+        },
+        {
+          "letter": "E",
+          "src": "audio/detector-07/e.flac",
+          "match_gain": 0.729962,
+          "match_db": -2.734
+        }
+      ]
+    }
+  ]
+}
