@@ -1,0 +1,325 @@
+{
+  "pack_id": "savannah-r7-park-pop-v8",
+  "pages": [
+    {
+      "id": "detector-01",
+      "index": 1,
+      "title": "Detector 1",
+      "description": "MP 407.3 \u2014 Very weak distant detector (\"zero defects, repeat\u2026 detector out\")",
+      "duration_s": 17.24,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-01/ref.flac",
+          "match_gain": 0.724436,
+          "match_db": -2.8
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-01/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/detector-01/r7-3db-park.flac",
+          "match_gain": 0.740287,
+          "match_db": -2.612
+        },
+        {
+          "index": 4,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/detector-01/r7-3db-park-pop.flac",
+          "match_gain": 0.774819,
+          "match_db": -2.216
+        }
+      ]
+    },
+    {
+      "id": "detector-02",
+      "index": 2,
+      "title": "Detector 2",
+      "description": "MP 378.0 \u2014 Very weak distant detector (\"Track 1, 476 axles\")",
+      "duration_s": 20.38,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-02/ref.flac",
+          "match_gain": 0.815643,
+          "match_db": -1.77
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-02/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/detector-02/r7-3db-park.flac",
+          "match_gain": 0.814986,
+          "match_db": -1.777
+        },
+        {
+          "index": 4,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/detector-02/r7-3db-park-pop.flac",
+          "match_gain": 0.831477,
+          "match_db": -1.603
+        }
+      ]
+    },
+    {
+      "id": "detector-03",
+      "index": 3,
+      "title": "Detector 3",
+      "description": "MP 379.x \u2014 Weak stepped-on pair with startup tone & FM bursts",
+      "duration_s": 21.66,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-03/ref.flac",
+          "match_gain": 0.77732,
+          "match_db": -2.188
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-03/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/detector-03/r7-3db-park.flac",
+          "match_gain": 0.965273,
+          "match_db": -0.307
+        },
+        {
+          "index": 4,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/detector-03/r7-3db-park-pop.flac",
+          "match_gain": 0.980393,
+          "match_db": -0.172
+        }
+      ]
+    },
+    {
+      "id": "detector-04",
+      "index": 4,
+      "title": "Detector 4",
+      "description": "MP 386.5 \u2014 Weak far-corridor detector with startup tone & FM popping",
+      "duration_s": 22.08,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-04/ref.flac",
+          "match_gain": 0.82054,
+          "match_db": -1.718
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-04/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/detector-04/r7-3db-park.flac",
+          "match_gain": 0.872871,
+          "match_db": -1.181
+        },
+        {
+          "index": 4,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/detector-04/r7-3db-park-pop.flac",
+          "match_gain": 0.88685,
+          "match_db": -1.043
+        }
+      ]
+    },
+    {
+      "id": "detector-05",
+      "index": 5,
+      "title": "Detector 5",
+      "description": "MP 364.1 \u2014 Moderately weak detector (\"CSX\u2026 24 axles\u2026 end of transmission\")",
+      "duration_s": 19.22,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-05/ref.flac",
+          "match_gain": 0.88736,
+          "match_db": -1.038
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-05/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/detector-05/r7-3db-park.flac",
+          "match_gain": 0.861787,
+          "match_db": -1.292
+        },
+        {
+          "index": 4,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/detector-05/r7-3db-park-pop.flac",
+          "match_gain": 0.869461,
+          "match_db": -1.215
+        }
+      ]
+    },
+    {
+      "id": "detector-06",
+      "index": 6,
+      "title": "Detector 6",
+      "description": "MP 355.8 \u2014 Moderately weak detector with speed readout",
+      "duration_s": 21.48,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-06/ref.flac",
+          "match_gain": 0.877203,
+          "match_db": -1.138
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-06/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/detector-06/r7-3db-park.flac",
+          "match_gain": 0.916537,
+          "match_db": -0.757
+        },
+        {
+          "index": 4,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/detector-06/r7-3db-park-pop.flac",
+          "match_gain": 0.930465,
+          "match_db": -0.626
+        }
+      ]
+    },
+    {
+      "id": "detector-07",
+      "index": 7,
+      "title": "Detector 7",
+      "description": "MP 282.5 \u2014 Moderately weak female-voice detector with 120 Hz mains buzz",
+      "duration_s": 20.74,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-07/ref.flac",
+          "match_gain": 0.907089,
+          "match_db": -0.847
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-07/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/detector-07/r7-3db-park.flac",
+          "match_gain": 0.92406,
+          "match_db": -0.686
+        },
+        {
+          "index": 4,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/detector-07/r7-3db-park-pop.flac",
+          "match_gain": 0.924805,
+          "match_db": -0.679
+        }
+      ]
+    },
+    {
+      "id": "stress-loud-to-quiet",
+      "index": 8,
+      "title": "Loud \u2192 Weak Stress Test",
+      "description": "Simulated hot base station (+6 dB MP 282.5) \u2192 0.5 s silence \u2192 weakest distant detector (MP 407.3). Use Fixed Volume to hear real leveling!",
+      "duration_s": 38.39,
+      "variants": [
+        {
+          "index": 1,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/stress-loud-to-quiet/raildsp-balanced.flac",
+          "match_gain": 0.625317,
+          "match_db": -4.078
+        },
+        {
+          "index": 2,
+          "id": "r7-3db-park",
+          "label": "R7 \u00b13 dB (Pause-Parked)",
+          "src": "audio/stress-loud-to-quiet/r7-3db-park.flac",
+          "match_gain": 0.991745,
+          "match_db": -0.072
+        },
+        {
+          "index": 3,
+          "id": "r7-3db-park-pop",
+          "label": "R7 \u00b13 dB + Pop Tamer",
+          "src": "audio/stress-loud-to-quiet/r7-3db-park-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    }
+  ]
+}
