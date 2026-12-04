@@ -1,0 +1,292 @@
+{
+  "pack_id": "savannah-weak-detectors-20261204-v6-open",
+  "pages": [
+    {
+      "id": "detector-01",
+      "index": 1,
+      "title": "Detector 1",
+      "description": "MP 407.3 \u2014 Very weak distant detector (\"zero defects, repeat\u2026 detector out\")",
+      "duration_s": 17.24,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-01/ref.flac",
+          "match_gain": 0.355222,
+          "match_db": -8.99
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-01/raildsp-balanced.flac",
+          "match_gain": 0.490343,
+          "match_db": -6.19
+        },
+        {
+          "index": 3,
+          "id": "raildsp-strong",
+          "label": "rail-dsp Strong",
+          "src": "audio/detector-01/raildsp-strong.flac",
+          "match_gain": 0.491473,
+          "match_db": -6.17
+        },
+        {
+          "index": 4,
+          "id": "dfn3-9",
+          "label": "DFN3-9",
+          "src": "audio/detector-01/dfn3-9.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-02",
+      "index": 2,
+      "title": "Detector 2",
+      "description": "MP 378.0 \u2014 Very weak distant detector (\"Track 1, 476 axles\")",
+      "duration_s": 20.38,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-02/ref.flac",
+          "match_gain": 0.622444,
+          "match_db": -4.118
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-02/raildsp-balanced.flac",
+          "match_gain": 0.763133,
+          "match_db": -2.348
+        },
+        {
+          "index": 3,
+          "id": "raildsp-strong",
+          "label": "rail-dsp Strong",
+          "src": "audio/detector-02/raildsp-strong.flac",
+          "match_gain": 0.772325,
+          "match_db": -2.244
+        },
+        {
+          "index": 4,
+          "id": "dfn3-9",
+          "label": "DFN3-9",
+          "src": "audio/detector-02/dfn3-9.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-03",
+      "index": 3,
+      "title": "Detector 3",
+      "description": "MP 379.x \u2014 Weak stepped-on pair with startup tone & FM bursts",
+      "duration_s": 21.66,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-03/ref.flac",
+          "match_gain": 0.537217,
+          "match_db": -5.397
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-03/raildsp-balanced.flac",
+          "match_gain": 0.691114,
+          "match_db": -3.209
+        },
+        {
+          "index": 3,
+          "id": "raildsp-strong",
+          "label": "rail-dsp Strong",
+          "src": "audio/detector-03/raildsp-strong.flac",
+          "match_gain": 0.70583,
+          "match_db": -3.026
+        },
+        {
+          "index": 4,
+          "id": "dfn3-9",
+          "label": "DFN3-9",
+          "src": "audio/detector-03/dfn3-9.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-04",
+      "index": 4,
+      "title": "Detector 4",
+      "description": "MP 386.5 \u2014 Weak far-corridor detector with startup tone & FM popping",
+      "duration_s": 22.08,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-04/ref.flac",
+          "match_gain": 0.639808,
+          "match_db": -3.879
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-04/raildsp-balanced.flac",
+          "match_gain": 0.779651,
+          "match_db": -2.162
+        },
+        {
+          "index": 3,
+          "id": "raildsp-strong",
+          "label": "rail-dsp Strong",
+          "src": "audio/detector-04/raildsp-strong.flac",
+          "match_gain": 0.78986,
+          "match_db": -2.049
+        },
+        {
+          "index": 4,
+          "id": "dfn3-9",
+          "label": "DFN3-9",
+          "src": "audio/detector-04/dfn3-9.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-05",
+      "index": 5,
+      "title": "Detector 5",
+      "description": "MP 364.1 \u2014 Moderately weak detector (\"CSX\u2026 24 axles\u2026 end of transmission\")",
+      "duration_s": 19.22,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-05/ref.flac",
+          "match_gain": 0.754658,
+          "match_db": -2.445
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-05/raildsp-balanced.flac",
+          "match_gain": 0.850452,
+          "match_db": -1.407
+        },
+        {
+          "index": 3,
+          "id": "raildsp-strong",
+          "label": "rail-dsp Strong",
+          "src": "audio/detector-05/raildsp-strong.flac",
+          "match_gain": 0.858025,
+          "match_db": -1.33
+        },
+        {
+          "index": 4,
+          "id": "dfn3-9",
+          "label": "DFN3-9",
+          "src": "audio/detector-05/dfn3-9.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-06",
+      "index": 6,
+      "title": "Detector 6",
+      "description": "MP 355.8 \u2014 Moderately weak detector with speed readout",
+      "duration_s": 21.48,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-06/ref.flac",
+          "match_gain": 0.756484,
+          "match_db": -2.424
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-06/raildsp-balanced.flac",
+          "match_gain": 0.862383,
+          "match_db": -1.286
+        },
+        {
+          "index": 3,
+          "id": "raildsp-strong",
+          "label": "rail-dsp Strong",
+          "src": "audio/detector-06/raildsp-strong.flac",
+          "match_gain": 0.870964,
+          "match_db": -1.2
+        },
+        {
+          "index": 4,
+          "id": "dfn3-9",
+          "label": "DFN3-9",
+          "src": "audio/detector-06/dfn3-9.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-07",
+      "index": 7,
+      "title": "Detector 7",
+      "description": "MP 282.5 \u2014 Moderately weak female-voice detector with 120 Hz mains buzz",
+      "duration_s": 20.74,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-07/ref.flac",
+          "match_gain": 0.660922,
+          "match_db": -3.597
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-07/raildsp-balanced.flac",
+          "match_gain": 0.728618,
+          "match_db": -2.75
+        },
+        {
+          "index": 3,
+          "id": "raildsp-strong",
+          "label": "rail-dsp Strong",
+          "src": "audio/detector-07/raildsp-strong.flac",
+          "match_gain": 0.734091,
+          "match_db": -2.685
+        },
+        {
+          "index": 4,
+          "id": "dfn3-9",
+          "label": "DFN3-9",
+          "src": "audio/detector-07/dfn3-9.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    }
+  ]
+}
