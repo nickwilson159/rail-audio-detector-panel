@@ -1,0 +1,325 @@
+{
+  "pack_id": "savannah-sharp-r7-v11",
+  "pages": [
+    {
+      "id": "detector-01",
+      "index": 1,
+      "title": "Detector 1",
+      "description": "MP 407.3 \u2014 Very weak distant detector (\"zero defects, repeat\u2026 detector out\")",
+      "duration_s": 17.24,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-01/ref.flac",
+          "match_gain": 0.689049,
+          "match_db": -3.235
+        },
+        {
+          "index": 2,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/detector-01/v11-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-01/v11-r7-3db.flac",
+          "match_gain": 0.712033,
+          "match_db": -2.95
+        },
+        {
+          "index": 4,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-01/v11-r7-3db-pop.flac",
+          "match_gain": 0.716968,
+          "match_db": -2.89
+        }
+      ]
+    },
+    {
+      "id": "detector-02",
+      "index": 2,
+      "title": "Detector 2",
+      "description": "MP 378.0 \u2014 Very weak distant detector (\"Track 1, 476 axles\")",
+      "duration_s": 20.38,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-02/ref.flac",
+          "match_gain": 0.738074,
+          "match_db": -2.638
+        },
+        {
+          "index": 2,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/detector-02/v11-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-02/v11-r7-3db.flac",
+          "match_gain": 0.876597,
+          "match_db": -1.144
+        },
+        {
+          "index": 4,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-02/v11-r7-3db-pop.flac",
+          "match_gain": 0.880745,
+          "match_db": -1.103
+        }
+      ]
+    },
+    {
+      "id": "detector-03",
+      "index": 3,
+      "title": "Detector 3",
+      "description": "MP 379.x \u2014 Weak stepped-on pair with startup tone & FM bursts",
+      "duration_s": 21.66,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-03/ref.flac",
+          "match_gain": 0.67197,
+          "match_db": -3.453
+        },
+        {
+          "index": 2,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/detector-03/v11-balanced.flac",
+          "match_gain": 0.926083,
+          "match_db": -0.667
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-03/v11-r7-3db.flac",
+          "match_gain": 0.992088,
+          "match_db": -0.069
+        },
+        {
+          "index": 4,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-03/v11-r7-3db-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-04",
+      "index": 4,
+      "title": "Detector 4",
+      "description": "MP 386.5 \u2014 Weak far-corridor detector with startup tone & FM popping",
+      "duration_s": 22.08,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-04/ref.flac",
+          "match_gain": 0.770371,
+          "match_db": -2.266
+        },
+        {
+          "index": 2,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/detector-04/v11-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-04/v11-r7-3db.flac",
+          "match_gain": 0.976787,
+          "match_db": -0.204
+        },
+        {
+          "index": 4,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-04/v11-r7-3db-pop.flac",
+          "match_gain": 0.981296,
+          "match_db": -0.164
+        }
+      ]
+    },
+    {
+      "id": "detector-05",
+      "index": 5,
+      "title": "Detector 5",
+      "description": "MP 364.1 \u2014 Moderately weak detector (\"CSX\u2026 24 axles\u2026 end of transmission\")",
+      "duration_s": 19.22,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-05/ref.flac",
+          "match_gain": 0.846642,
+          "match_db": -1.446
+        },
+        {
+          "index": 2,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/detector-05/v11-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-05/v11-r7-3db.flac",
+          "match_gain": 0.92151,
+          "match_db": -0.71
+        },
+        {
+          "index": 4,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-05/v11-r7-3db-pop.flac",
+          "match_gain": 0.921616,
+          "match_db": -0.709
+        }
+      ]
+    },
+    {
+      "id": "detector-06",
+      "index": 6,
+      "title": "Detector 6",
+      "description": "MP 355.8 \u2014 Moderately weak detector with speed readout",
+      "duration_s": 21.48,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-06/ref.flac",
+          "match_gain": 0.826133,
+          "match_db": -1.659
+        },
+        {
+          "index": 2,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/detector-06/v11-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-06/v11-r7-3db.flac",
+          "match_gain": 0.962609,
+          "match_db": -0.331
+        },
+        {
+          "index": 4,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-06/v11-r7-3db-pop.flac",
+          "match_gain": 0.963496,
+          "match_db": -0.323
+        }
+      ]
+    },
+    {
+      "id": "detector-07",
+      "index": 7,
+      "title": "Detector 7",
+      "description": "MP 282.5 \u2014 Moderately weak female-voice detector with 120 Hz mains buzz",
+      "duration_s": 20.74,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-07/ref.flac",
+          "match_gain": 0.793597,
+          "match_db": -2.008
+        },
+        {
+          "index": 2,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/detector-07/v11-balanced.flac",
+          "match_gain": 0.936915,
+          "match_db": -0.566
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-07/v11-r7-3db.flac",
+          "match_gain": 0.998734,
+          "match_db": -0.011
+        },
+        {
+          "index": 4,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-07/v11-r7-3db-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "stress-loud-to-quiet",
+      "index": 8,
+      "title": "Loud \u2192 Weak Stress Test",
+      "description": "Simulated hot base station (+6 dB MP 282.5) \u2192 0.5 s silence \u2192 weakest distant detector (MP 407.3). Use Fixed Volume to hear real leveling!",
+      "duration_s": 38.39,
+      "variants": [
+        {
+          "index": 1,
+          "id": "v11-balanced",
+          "label": "rail-dsp Balanced (v11)",
+          "src": "audio/stress-loud-to-quiet/v11-balanced.flac",
+          "match_gain": 0.627408,
+          "match_db": -4.049
+        },
+        {
+          "index": 2,
+          "id": "v11-r7-3db",
+          "label": "v11 + R7 \u00b13 dB (Clean)",
+          "src": "audio/stress-loud-to-quiet/v11-r7-3db.flac",
+          "match_gain": 0.998734,
+          "match_db": -0.011
+        },
+        {
+          "index": 3,
+          "id": "v11-r7-3db-pop",
+          "label": "v11 + R7 \u00b13 dB + Tight Pop",
+          "src": "audio/stress-loud-to-quiet/v11-r7-3db-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    }
+  ]
+}
