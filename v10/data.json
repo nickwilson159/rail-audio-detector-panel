@@ -1,0 +1,325 @@
+{
+  "pack_id": "savannah-postnr-r7-v10",
+  "pages": [
+    {
+      "id": "detector-01",
+      "index": 1,
+      "title": "Detector 1",
+      "description": "MP 407.3 \u2014 Very weak distant detector (\"zero defects, repeat\u2026 detector out\")",
+      "duration_s": 17.24,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-01/ref.flac",
+          "match_gain": 0.724436,
+          "match_db": -2.8
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-01/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-01/postnr-r7-3db.flac",
+          "match_gain": 0.710232,
+          "match_db": -2.972
+        },
+        {
+          "index": 4,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-01/postnr-r7-3db-pop.flac",
+          "match_gain": 0.715649,
+          "match_db": -2.906
+        }
+      ]
+    },
+    {
+      "id": "detector-02",
+      "index": 2,
+      "title": "Detector 2",
+      "description": "MP 378.0 \u2014 Very weak distant detector (\"Track 1, 476 axles\")",
+      "duration_s": 20.38,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-02/ref.flac",
+          "match_gain": 0.815643,
+          "match_db": -1.77
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-02/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-02/postnr-r7-3db.flac",
+          "match_gain": 0.873072,
+          "match_db": -1.179
+        },
+        {
+          "index": 4,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-02/postnr-r7-3db-pop.flac",
+          "match_gain": 0.878416,
+          "match_db": -1.126
+        }
+      ]
+    },
+    {
+      "id": "detector-03",
+      "index": 3,
+      "title": "Detector 3",
+      "description": "MP 379.x \u2014 Weak stepped-on pair with startup tone & FM bursts",
+      "duration_s": 21.66,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-03/ref.flac",
+          "match_gain": 0.750153,
+          "match_db": -2.497
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-03/raildsp-balanced.flac",
+          "match_gain": 0.96505,
+          "match_db": -0.309
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-03/postnr-r7-3db.flac",
+          "match_gain": 0.987984,
+          "match_db": -0.105
+        },
+        {
+          "index": 4,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-03/postnr-r7-3db-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-04",
+      "index": 4,
+      "title": "Detector 4",
+      "description": "MP 386.5 \u2014 Weak far-corridor detector with startup tone & FM popping",
+      "duration_s": 22.08,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-04/ref.flac",
+          "match_gain": 0.82054,
+          "match_db": -1.718
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-04/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-04/postnr-r7-3db.flac",
+          "match_gain": 0.963829,
+          "match_db": -0.32
+        },
+        {
+          "index": 4,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-04/postnr-r7-3db-pop.flac",
+          "match_gain": 0.972523,
+          "match_db": -0.242
+        }
+      ]
+    },
+    {
+      "id": "detector-05",
+      "index": 5,
+      "title": "Detector 5",
+      "description": "MP 364.1 \u2014 Moderately weak detector (\"CSX\u2026 24 axles\u2026 end of transmission\")",
+      "duration_s": 19.22,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-05/ref.flac",
+          "match_gain": 0.88736,
+          "match_db": -1.038
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-05/raildsp-balanced.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-05/postnr-r7-3db.flac",
+          "match_gain": 0.953674,
+          "match_db": -0.412
+        },
+        {
+          "index": 4,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-05/postnr-r7-3db-pop.flac",
+          "match_gain": 0.963607,
+          "match_db": -0.322
+        }
+      ]
+    },
+    {
+      "id": "detector-06",
+      "index": 6,
+      "title": "Detector 6",
+      "description": "MP 355.8 \u2014 Moderately weak detector with speed readout",
+      "duration_s": 21.48,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-06/ref.flac",
+          "match_gain": 0.863078,
+          "match_db": -1.279
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-06/raildsp-balanced.flac",
+          "match_gain": 0.984011,
+          "match_db": -0.14
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-06/postnr-r7-3db.flac",
+          "match_gain": 0.992773,
+          "match_db": -0.063
+        },
+        {
+          "index": 4,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-06/postnr-r7-3db-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-07",
+      "index": 7,
+      "title": "Detector 7",
+      "description": "MP 282.5 \u2014 Moderately weak female-voice detector with 120 Hz mains buzz",
+      "duration_s": 20.74,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-07/ref.flac",
+          "match_gain": 0.900949,
+          "match_db": -0.906
+        },
+        {
+          "index": 2,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/detector-07/raildsp-balanced.flac",
+          "match_gain": 0.993116,
+          "match_db": -0.06
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/detector-07/postnr-r7-3db.flac",
+          "match_gain": 0.999885,
+          "match_db": -0.001
+        },
+        {
+          "index": 4,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/detector-07/postnr-r7-3db-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "stress-loud-to-quiet",
+      "index": 8,
+      "title": "Loud \u2192 Weak Stress Test",
+      "description": "Simulated hot base station (+6 dB MP 282.5) \u2192 0.5 s silence \u2192 weakest distant detector (MP 407.3). Use Fixed Volume to hear real leveling!",
+      "duration_s": 38.39,
+      "variants": [
+        {
+          "index": 1,
+          "id": "raildsp-balanced",
+          "label": "rail-dsp Balanced",
+          "src": "audio/stress-loud-to-quiet/raildsp-balanced.flac",
+          "match_gain": 0.628058,
+          "match_db": -4.04
+        },
+        {
+          "index": 2,
+          "id": "postnr-r7-3db",
+          "label": "Post-NR R7 \u00b13 dB (Clean)",
+          "src": "audio/stress-loud-to-quiet/postnr-r7-3db.flac",
+          "match_gain": 0.998964,
+          "match_db": -0.009
+        },
+        {
+          "index": 3,
+          "id": "postnr-r7-3db-pop",
+          "label": "Post-NR R7 \u00b13 dB + Tight Pop",
+          "src": "audio/stress-loud-to-quiet/postnr-r7-3db-pop.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    }
+  ]
+}
