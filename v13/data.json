@@ -1,0 +1,325 @@
+{
+  "pack_id": "savannah-6db-strong-v13",
+  "pages": [
+    {
+      "id": "detector-01",
+      "index": 1,
+      "title": "Detector 1",
+      "description": "MP 407.3 \u2014 Very weak distant detector (\"zero defects, repeat\u2026 detector out\")",
+      "duration_s": 17.24,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-01/ref.flac",
+          "match_gain": 0.990376,
+          "match_db": -0.084
+        },
+        {
+          "index": 2,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-01/v12-bal-3db.flac",
+          "match_gain": 0.998964,
+          "match_db": -0.009
+        },
+        {
+          "index": 3,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/detector-01/v13-bal-6db.flac",
+          "match_gain": 0.817335,
+          "match_db": -1.752
+        },
+        {
+          "index": 4,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-01/v13-strong-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-02",
+      "index": 2,
+      "title": "Detector 2",
+      "description": "MP 378.0 \u2014 Very weak distant detector (\"Track 1, 476 axles\")",
+      "duration_s": 20.38,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-02/ref.flac",
+          "match_gain": 0.825753,
+          "match_db": -1.663
+        },
+        {
+          "index": 2,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-02/v12-bal-3db.flac",
+          "match_gain": 0.989122,
+          "match_db": -0.095
+        },
+        {
+          "index": 3,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/detector-02/v13-bal-6db.flac",
+          "match_gain": 0.947218,
+          "match_db": -0.471
+        },
+        {
+          "index": 4,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-02/v13-strong-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-03",
+      "index": 3,
+      "title": "Detector 3",
+      "description": "MP 379.x \u2014 Weak stepped-on pair with startup tone & FM bursts",
+      "duration_s": 21.66,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-03/ref.flac",
+          "match_gain": 0.662293,
+          "match_db": -3.579
+        },
+        {
+          "index": 2,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-03/v12-bal-3db.flac",
+          "match_gain": 0.990604,
+          "match_db": -0.082
+        },
+        {
+          "index": 3,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/detector-03/v13-bal-6db.flac",
+          "match_gain": 0.970063,
+          "match_db": -0.264
+        },
+        {
+          "index": 4,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-03/v13-strong-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-04",
+      "index": 4,
+      "title": "Detector 4",
+      "description": "MP 386.5 \u2014 Weak far-corridor detector with startup tone & FM popping",
+      "duration_s": 22.08,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-04/ref.flac",
+          "match_gain": 0.77732,
+          "match_db": -2.188
+        },
+        {
+          "index": 2,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-04/v12-bal-3db.flac",
+          "match_gain": 0.993345,
+          "match_db": -0.058
+        },
+        {
+          "index": 3,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/detector-04/v13-bal-6db.flac",
+          "match_gain": 0.992202,
+          "match_db": -0.068
+        },
+        {
+          "index": 4,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-04/v13-strong-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-05",
+      "index": 5,
+      "title": "Detector 5",
+      "description": "MP 364.1 \u2014 Moderately weak detector (\"CSX\u2026 24 axles\u2026 end of transmission\")",
+      "duration_s": 19.22,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-05/ref.flac",
+          "match_gain": 0.913061,
+          "match_db": -0.79
+        },
+        {
+          "index": 2,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-05/v12-bal-3db.flac",
+          "match_gain": 0.998389,
+          "match_db": -0.014
+        },
+        {
+          "index": 3,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/detector-05/v13-bal-6db.flac",
+          "match_gain": 0.998389,
+          "match_db": -0.014
+        },
+        {
+          "index": 4,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-05/v13-strong-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-06",
+      "index": 6,
+      "title": "Detector 6",
+      "description": "MP 355.8 \u2014 Moderately weak detector with speed readout",
+      "duration_s": 21.48,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-06/ref.flac",
+          "match_gain": 0.839267,
+          "match_db": -1.522
+        },
+        {
+          "index": 2,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-06/v12-bal-3db.flac",
+          "match_gain": 0.9822,
+          "match_db": -0.156
+        },
+        {
+          "index": 3,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/detector-06/v13-bal-6db.flac",
+          "match_gain": 0.978025,
+          "match_db": -0.193
+        },
+        {
+          "index": 4,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-06/v13-strong-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "detector-07",
+      "index": 7,
+      "title": "Detector 7",
+      "description": "MP 282.5 \u2014 Moderately weak female-voice detector with 120 Hz mains buzz",
+      "duration_s": 20.74,
+      "variants": [
+        {
+          "index": 1,
+          "id": "ref",
+          "label": "Reference",
+          "src": "audio/detector-07/ref.flac",
+          "match_gain": 0.784603,
+          "match_db": -2.107
+        },
+        {
+          "index": 2,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-07/v12-bal-3db.flac",
+          "match_gain": 0.990034,
+          "match_db": -0.087
+        },
+        {
+          "index": 3,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/detector-07/v13-bal-6db.flac",
+          "match_gain": 0.990034,
+          "match_db": -0.087
+        },
+        {
+          "index": 4,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/detector-07/v13-strong-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "stress-loud-to-quiet",
+      "index": 8,
+      "title": "Loud \u2192 Weak Stress Test",
+      "description": "Simulated hot base station (+6 dB MP 282.5) \u2192 0.5 s silence \u2192 weakest distant detector (MP 407.3). Use Fixed Volume to hear real leveling!",
+      "duration_s": 38.39,
+      "variants": [
+        {
+          "index": 1,
+          "id": "v12-bal-3db",
+          "label": "Balanced + R7 \u00b13 dB + De-Pop",
+          "src": "audio/stress-loud-to-quiet/v12-bal-3db.flac",
+          "match_gain": 1.0,
+          "match_db": 0.0
+        },
+        {
+          "index": 2,
+          "id": "v13-bal-6db",
+          "label": "Balanced + R7 \u00b16 dB + De-Pop",
+          "src": "audio/stress-loud-to-quiet/v13-bal-6db.flac",
+          "match_gain": 0.939615,
+          "match_db": -0.541
+        },
+        {
+          "index": 3,
+          "id": "v13-strong-3db",
+          "label": "Strong + R7 \u00b13 dB + De-Pop",
+          "src": "audio/stress-loud-to-quiet/v13-strong-3db.flac",
+          "match_gain": 0.996667,
+          "match_db": -0.029
+        }
+      ]
+    }
+  ]
+}
