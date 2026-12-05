@@ -1,0 +1,348 @@
+{
+ "pack_id": "savannah-fable-v16",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.646013,
+     "match_db": -3.795
+    },
+    {
+     "index": 2,
+     "id": "v15",
+     "label": "v15: As Heard",
+     "src": "audio/detector-01/v15.flac",
+     "match_gain": 0.982586,
+     "match_db": -0.153
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v16: Tighter Gate + Steady Floor",
+     "src": "audio/detector-01/new.flac",
+     "match_gain": 0.968479,
+     "match_db": -0.278
+    },
+    {
+     "index": 4,
+     "id": "new-wl",
+     "label": "v16 + Word Leveler",
+     "src": "audio/detector-01/new-wl.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "new-wl-lev",
+     "label": "v16 + Word Leveler + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-01/new-wl-lev.flac",
+     "match_gain": 0.907,
+     "match_db": -0.848
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.789117,
+     "match_db": -2.057
+    },
+    {
+     "index": 2,
+     "id": "v15",
+     "label": "v15: As Heard",
+     "src": "audio/detector-02/v15.flac",
+     "match_gain": 0.952002,
+     "match_db": -0.427
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v16: Tighter Gate + Steady Floor",
+     "src": "audio/detector-02/new.flac",
+     "match_gain": 0.949673,
+     "match_db": -0.449
+    },
+    {
+     "index": 4,
+     "id": "new-wl",
+     "label": "v16 + Word Leveler",
+     "src": "audio/detector-02/new-wl.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "new-wl-lev",
+     "label": "v16 + Word Leveler + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-02/new-wl-lev.flac",
+     "match_gain": 0.85755,
+     "match_db": -1.335
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.636854,
+     "match_db": -3.919
+    },
+    {
+     "index": 2,
+     "id": "v15",
+     "label": "v15: As Heard",
+     "src": "audio/detector-03/v15.flac",
+     "match_gain": 0.819218,
+     "match_db": -1.732
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v16: Tighter Gate + Steady Floor",
+     "src": "audio/detector-03/new.flac",
+     "match_gain": 0.832788,
+     "match_db": -1.589
+    },
+    {
+     "index": 4,
+     "id": "new-wl",
+     "label": "v16 + Word Leveler",
+     "src": "audio/detector-03/new-wl.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "new-wl-lev",
+     "label": "v16 + Word Leveler + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-03/new-wl-lev.flac",
+     "match_gain": 0.834398,
+     "match_db": -1.573
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.79043,
+     "match_db": -2.043
+    },
+    {
+     "index": 2,
+     "id": "v15",
+     "label": "v15: As Heard",
+     "src": "audio/detector-04/v15.flac",
+     "match_gain": 0.930691,
+     "match_db": -0.624
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v16: Tighter Gate + Steady Floor",
+     "src": "audio/detector-04/new.flac",
+     "match_gain": 0.93588,
+     "match_db": -0.576
+    },
+    {
+     "index": 4,
+     "id": "new-wl",
+     "label": "v16 + Word Leveler",
+     "src": "audio/detector-04/new-wl.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "new-wl-lev",
+     "label": "v16 + Word Leveler + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-04/new-wl-lev.flac",
+     "match_gain": 0.832463,
+     "match_db": -1.593
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 0.88139,
+     "match_db": -1.097
+    },
+    {
+     "index": 2,
+     "id": "v15",
+     "label": "v15: As Heard",
+     "src": "audio/detector-05/v15.flac",
+     "match_gain": 0.922172,
+     "match_db": -0.704
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v16: Tighter Gate + Steady Floor",
+     "src": "audio/detector-05/new.flac",
+     "match_gain": 0.927842,
+     "match_db": -0.651
+    },
+    {
+     "index": 4,
+     "id": "new-wl",
+     "label": "v16 + Word Leveler",
+     "src": "audio/detector-05/new-wl.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "new-wl-lev",
+     "label": "v16 + Word Leveler + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-05/new-wl-lev.flac",
+     "match_gain": 0.843889,
+     "match_db": -1.474
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 0.829715,
+     "match_db": -1.621
+    },
+    {
+     "index": 2,
+     "id": "v15",
+     "label": "v15: As Heard",
+     "src": "audio/detector-06/v15.flac",
+     "match_gain": 0.882263,
+     "match_db": -1.088
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v16: Tighter Gate + Steady Floor",
+     "src": "audio/detector-06/new.flac",
+     "match_gain": 0.888296,
+     "match_db": -1.029
+    },
+    {
+     "index": 4,
+     "id": "new-wl",
+     "label": "v16 + Word Leveler",
+     "src": "audio/detector-06/new-wl.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "new-wl-lev",
+     "label": "v16 + Word Leveler + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-06/new-wl-lev.flac",
+     "match_gain": 0.818332,
+     "match_db": -1.741
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.775619,
+     "match_db": -2.207
+    },
+    {
+     "index": 2,
+     "id": "v15",
+     "label": "v15: As Heard",
+     "src": "audio/detector-07/v15.flac",
+     "match_gain": 0.810821,
+     "match_db": -1.821
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v16: Tighter Gate + Steady Floor",
+     "src": "audio/detector-07/new.flac",
+     "match_gain": 0.814698,
+     "match_db": -1.78
+    },
+    {
+     "index": 4,
+     "id": "new-wl",
+     "label": "v16 + Word Leveler",
+     "src": "audio/detector-07/new-wl.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "new-wl-lev",
+     "label": "v16 + Word Leveler + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-07/new-wl-lev.flac",
+     "match_gain": 0.834703,
+     "match_db": -1.569
+    }
+   ]
+  }
+ ]
+}
