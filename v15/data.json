@@ -1,0 +1,292 @@
+{
+ "pack_id": "savannah-fable-v15",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.615964,
+     "match_db": -4.209
+    },
+    {
+     "index": 2,
+     "id": "v14",
+     "label": "v14: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-01/v14.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v15: Steady Floor + Even Word Opening",
+     "src": "audio/detector-01/new.flac",
+     "match_gain": 0.936881,
+     "match_db": -0.566
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "v15 + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-01/new-lev.flac",
+     "match_gain": 0.801745,
+     "match_db": -1.919
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.812228,
+     "match_db": -1.806
+    },
+    {
+     "index": 2,
+     "id": "v14",
+     "label": "v14: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-02/v14.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v15: Steady Floor + Even Word Opening",
+     "src": "audio/detector-02/new.flac",
+     "match_gain": 0.979884,
+     "match_db": -0.177
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "v15 + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-02/new-lev.flac",
+     "match_gain": 0.819891,
+     "match_db": -1.725
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.728764,
+     "match_db": -2.748
+    },
+    {
+     "index": 2,
+     "id": "v14",
+     "label": "v14: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-03/v14.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v15: Steady Floor + Even Word Opening",
+     "src": "audio/detector-03/new.flac",
+     "match_gain": 0.937447,
+     "match_db": -0.561
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "v15 + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-03/new-lev.flac",
+     "match_gain": 0.940921,
+     "match_db": -0.529
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.827196,
+     "match_db": -1.648
+    },
+    {
+     "index": 2,
+     "id": "v14",
+     "label": "v14: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-04/v14.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v15: Steady Floor + Even Word Opening",
+     "src": "audio/detector-04/new.flac",
+     "match_gain": 0.97398,
+     "match_db": -0.229
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "v15 + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-04/new-lev.flac",
+     "match_gain": 0.855979,
+     "match_db": -1.351
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 0.952182,
+     "match_db": -0.426
+    },
+    {
+     "index": 2,
+     "id": "v14",
+     "label": "v14: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-05/v14.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v15: Steady Floor + Even Word Opening",
+     "src": "audio/detector-05/new.flac",
+     "match_gain": 0.996239,
+     "match_db": -0.033
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "v15 + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-05/new-lev.flac",
+     "match_gain": 0.881534,
+     "match_db": -1.095
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 0.937556,
+     "match_db": -0.56
+    },
+    {
+     "index": 2,
+     "id": "v14",
+     "label": "v14: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-06/v14.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v15: Steady Floor + Even Word Opening",
+     "src": "audio/detector-06/new.flac",
+     "match_gain": 0.996934,
+     "match_db": -0.027
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "v15 + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-06/new-lev.flac",
+     "match_gain": 0.848134,
+     "match_db": -1.431
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.948235,
+     "match_db": -0.462
+    },
+    {
+     "index": 2,
+     "id": "v14",
+     "label": "v14: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-07/v14.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "v15: Steady Floor + Even Word Opening",
+     "src": "audio/detector-07/new.flac",
+     "match_gain": 0.991271,
+     "match_db": -0.076
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "v15 + Speech-Only Leveler (R7 ±3 dB)",
+     "src": "audio/detector-07/new-lev.flac",
+     "match_gain": 0.949129,
+     "match_db": -0.453
+    }
+   ]
+  }
+ ]
+}
