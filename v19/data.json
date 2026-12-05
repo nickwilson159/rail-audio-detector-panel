@@ -1,0 +1,404 @@
+{
+ "pack_id": "savannah-fable-v19",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.588213,
+     "match_db": -4.609
+    },
+    {
+     "index": 2,
+     "id": "v18-aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost (As Heard)",
+     "src": "audio/detector-01/v18-aid.flac",
+     "match_gain": 0.799153,
+     "match_db": -1.947
+    },
+    {
+     "index": 3,
+     "id": "v18-follow-d70",
+     "label": "v18: + Highs Follow 50% + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-01/v18-follow-d70.flac",
+     "match_gain": 0.91306,
+     "match_db": -0.79
+    },
+    {
+     "index": 4,
+     "id": "d55",
+     "label": "v19: Voice Aid + Weak Floor 55%",
+     "src": "audio/detector-01/d55.flac",
+     "match_gain": 0.867734,
+     "match_db": -1.232
+    },
+    {
+     "index": 5,
+     "id": "d70",
+     "label": "v19: Voice Aid + Weak Floor 70%",
+     "src": "audio/detector-01/d70.flac",
+     "match_gain": 0.934943,
+     "match_db": -0.584
+    },
+    {
+     "index": 6,
+     "id": "d85",
+     "label": "v19: Voice Aid + Weak Floor 85%",
+     "src": "audio/detector-01/d85.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.891303,
+     "match_db": -0.999
+    },
+    {
+     "index": 2,
+     "id": "v18-aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost (As Heard)",
+     "src": "audio/detector-02/v18-aid.flac",
+     "match_gain": 0.954911,
+     "match_db": -0.401
+    },
+    {
+     "index": 3,
+     "id": "v18-follow-d70",
+     "label": "v18: + Highs Follow 50% + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-02/v18-follow-d70.flac",
+     "match_gain": 0.989202,
+     "match_db": -0.094
+    },
+    {
+     "index": 4,
+     "id": "d55",
+     "label": "v19: Voice Aid + Weak Floor 55%",
+     "src": "audio/detector-02/d55.flac",
+     "match_gain": 0.970602,
+     "match_db": -0.259
+    },
+    {
+     "index": 5,
+     "id": "d70",
+     "label": "v19: Voice Aid + Weak Floor 70%",
+     "src": "audio/detector-02/d70.flac",
+     "match_gain": 0.992602,
+     "match_db": -0.064
+    },
+    {
+     "index": 6,
+     "id": "d85",
+     "label": "v19: Voice Aid + Weak Floor 85%",
+     "src": "audio/detector-02/d85.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.760829,
+     "match_db": -2.374
+    },
+    {
+     "index": 2,
+     "id": "v18-aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost (As Heard)",
+     "src": "audio/detector-03/v18-aid.flac",
+     "match_gain": 0.972662,
+     "match_db": -0.241
+    },
+    {
+     "index": 3,
+     "id": "v18-follow-d70",
+     "label": "v18: + Highs Follow 50% + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-03/v18-follow-d70.flac",
+     "match_gain": 0.970942,
+     "match_db": -0.256
+    },
+    {
+     "index": 4,
+     "id": "d55",
+     "label": "v19: Voice Aid + Weak Floor 55%",
+     "src": "audio/detector-03/d55.flac",
+     "match_gain": 0.976449,
+     "match_db": -0.207
+    },
+    {
+     "index": 5,
+     "id": "d70",
+     "label": "v19: Voice Aid + Weak Floor 70%",
+     "src": "audio/detector-03/d70.flac",
+     "match_gain": 0.98087,
+     "match_db": -0.168
+    },
+    {
+     "index": 6,
+     "id": "d85",
+     "label": "v19: Voice Aid + Weak Floor 85%",
+     "src": "audio/detector-03/d85.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.913326,
+     "match_db": -0.787
+    },
+    {
+     "index": 2,
+     "id": "v18-aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost (As Heard)",
+     "src": "audio/detector-04/v18-aid.flac",
+     "match_gain": 0.958336,
+     "match_db": -0.37
+    },
+    {
+     "index": 3,
+     "id": "v18-follow-d70",
+     "label": "v18: + Highs Follow 50% + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-04/v18-follow-d70.flac",
+     "match_gain": 0.958561,
+     "match_db": -0.368
+    },
+    {
+     "index": 4,
+     "id": "d55",
+     "label": "v19: Voice Aid + Weak Floor 55%",
+     "src": "audio/detector-04/d55.flac",
+     "match_gain": 0.955259,
+     "match_db": -0.398
+    },
+    {
+     "index": 5,
+     "id": "d70",
+     "label": "v19: Voice Aid + Weak Floor 70%",
+     "src": "audio/detector-04/d70.flac",
+     "match_gain": 0.959919,
+     "match_db": -0.355
+    },
+    {
+     "index": 6,
+     "id": "d85",
+     "label": "v19: Voice Aid + Weak Floor 85%",
+     "src": "audio/detector-04/d85.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v18-aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost (As Heard)",
+     "src": "audio/detector-05/v18-aid.flac",
+     "match_gain": 0.957455,
+     "match_db": -0.378
+    },
+    {
+     "index": 3,
+     "id": "v18-follow-d70",
+     "label": "v18: + Highs Follow 50% + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-05/v18-follow-d70.flac",
+     "match_gain": 0.954015,
+     "match_db": -0.409
+    },
+    {
+     "index": 4,
+     "id": "d55",
+     "label": "v19: Voice Aid + Weak Floor 55%",
+     "src": "audio/detector-05/d55.flac",
+     "match_gain": 0.958942,
+     "match_db": -0.364
+    },
+    {
+     "index": 5,
+     "id": "d70",
+     "label": "v19: Voice Aid + Weak Floor 70%",
+     "src": "audio/detector-05/d70.flac",
+     "match_gain": 0.954919,
+     "match_db": -0.401
+    },
+    {
+     "index": 6,
+     "id": "d85",
+     "label": "v19: Voice Aid + Weak Floor 85%",
+     "src": "audio/detector-05/d85.flac",
+     "match_gain": 0.954622,
+     "match_db": -0.403
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v18-aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost (As Heard)",
+     "src": "audio/detector-06/v18-aid.flac",
+     "match_gain": 0.986377,
+     "match_db": -0.119
+    },
+    {
+     "index": 3,
+     "id": "v18-follow-d70",
+     "label": "v18: + Highs Follow 50% + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-06/v18-follow-d70.flac",
+     "match_gain": 0.991902,
+     "match_db": -0.071
+    },
+    {
+     "index": 4,
+     "id": "d55",
+     "label": "v19: Voice Aid + Weak Floor 55%",
+     "src": "audio/detector-06/d55.flac",
+     "match_gain": 0.99103,
+     "match_db": -0.078
+    },
+    {
+     "index": 5,
+     "id": "d70",
+     "label": "v19: Voice Aid + Weak Floor 70%",
+     "src": "audio/detector-06/d70.flac",
+     "match_gain": 0.99207,
+     "match_db": -0.069
+    },
+    {
+     "index": 6,
+     "id": "d85",
+     "label": "v19: Voice Aid + Weak Floor 85%",
+     "src": "audio/detector-06/d85.flac",
+     "match_gain": 0.986636,
+     "match_db": -0.117
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.931085,
+     "match_db": -0.62
+    },
+    {
+     "index": 2,
+     "id": "v18-aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost (As Heard)",
+     "src": "audio/detector-07/v18-aid.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "v18-follow-d70",
+     "label": "v18: + Highs Follow 50% + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-07/v18-follow-d70.flac",
+     "match_gain": 0.997066,
+     "match_db": -0.026
+    },
+    {
+     "index": 4,
+     "id": "d55",
+     "label": "v19: Voice Aid + Weak Floor 55%",
+     "src": "audio/detector-07/d55.flac",
+     "match_gain": 0.996684,
+     "match_db": -0.029
+    },
+    {
+     "index": 5,
+     "id": "d70",
+     "label": "v19: Voice Aid + Weak Floor 70%",
+     "src": "audio/detector-07/d70.flac",
+     "match_gain": 0.997616,
+     "match_db": -0.021
+    },
+    {
+     "index": 6,
+     "id": "d85",
+     "label": "v19: Voice Aid + Weak Floor 85%",
+     "src": "audio/detector-07/d85.flac",
+     "match_gain": 0.997281,
+     "match_db": -0.024
+    }
+   ]
+  }
+ ]
+}
