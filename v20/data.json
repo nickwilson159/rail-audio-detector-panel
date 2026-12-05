@@ -1,0 +1,348 @@
+{
+ "pack_id": "savannah-fable-v20",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.629144,
+     "match_db": -4.025
+    },
+    {
+     "index": 2,
+     "id": "v19-d70",
+     "label": "v19: Voice Aid + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-01/v19-d70.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "v19-d40",
+     "label": "v19: Voice Aid, Default Weak Floor (As Heard)",
+     "src": "audio/detector-01/v19-d40.flac",
+     "match_gain": 0.854761,
+     "match_db": -1.363
+    },
+    {
+     "index": 4,
+     "id": "pops",
+     "label": "v20: Default Weak Floor + New Pop Rules",
+     "src": "audio/detector-01/pops.flac",
+     "match_gain": 0.827494,
+     "match_db": -1.645
+    },
+    {
+     "index": 5,
+     "id": "pops-edges",
+     "label": "v20: Default Weak Floor + New Pop Rules + Word-Edge Pops",
+     "src": "audio/detector-01/pops-edges.flac",
+     "match_gain": 0.828994,
+     "match_db": -1.629
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.897945,
+     "match_db": -0.935
+    },
+    {
+     "index": 2,
+     "id": "v19-d70",
+     "label": "v19: Voice Aid + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-02/v19-d70.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "v19-d40",
+     "label": "v19: Voice Aid, Default Weak Floor (As Heard)",
+     "src": "audio/detector-02/v19-d40.flac",
+     "match_gain": 0.962028,
+     "match_db": -0.336
+    },
+    {
+     "index": 4,
+     "id": "pops",
+     "label": "v20: Default Weak Floor + New Pop Rules",
+     "src": "audio/detector-02/pops.flac",
+     "match_gain": 0.960692,
+     "match_db": -0.348
+    },
+    {
+     "index": 5,
+     "id": "pops-edges",
+     "label": "v20: Default Weak Floor + New Pop Rules + Word-Edge Pops",
+     "src": "audio/detector-02/pops-edges.flac",
+     "match_gain": 0.961338,
+     "match_db": -0.342
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.775668,
+     "match_db": -2.206
+    },
+    {
+     "index": 2,
+     "id": "v19-d70",
+     "label": "v19: Voice Aid + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-03/v19-d70.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "v19-d40",
+     "label": "v19: Voice Aid, Default Weak Floor (As Heard)",
+     "src": "audio/detector-03/v19-d40.flac",
+     "match_gain": 0.991632,
+     "match_db": -0.073
+    },
+    {
+     "index": 4,
+     "id": "pops",
+     "label": "v20: Default Weak Floor + New Pop Rules",
+     "src": "audio/detector-03/pops.flac",
+     "match_gain": 0.966064,
+     "match_db": -0.3
+    },
+    {
+     "index": 5,
+     "id": "pops-edges",
+     "label": "v20: Default Weak Floor + New Pop Rules + Word-Edge Pops",
+     "src": "audio/detector-03/pops-edges.flac",
+     "match_gain": 0.999822,
+     "match_db": -0.002
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.950141,
+     "match_db": -0.444
+    },
+    {
+     "index": 2,
+     "id": "v19-d70",
+     "label": "v19: Voice Aid + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-04/v19-d70.flac",
+     "match_gain": 0.998611,
+     "match_db": -0.012
+    },
+    {
+     "index": 3,
+     "id": "v19-d40",
+     "label": "v19: Voice Aid, Default Weak Floor (As Heard)",
+     "src": "audio/detector-04/v19-d40.flac",
+     "match_gain": 0.996965,
+     "match_db": -0.026
+    },
+    {
+     "index": 4,
+     "id": "pops",
+     "label": "v20: Default Weak Floor + New Pop Rules",
+     "src": "audio/detector-04/pops.flac",
+     "match_gain": 0.994569,
+     "match_db": -0.047
+    },
+    {
+     "index": 5,
+     "id": "pops-edges",
+     "label": "v20: Default Weak Floor + New Pop Rules + Word-Edge Pops",
+     "src": "audio/detector-04/pops-edges.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v19-d70",
+     "label": "v19: Voice Aid + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-05/v19-d70.flac",
+     "match_gain": 0.954919,
+     "match_db": -0.401
+    },
+    {
+     "index": 3,
+     "id": "v19-d40",
+     "label": "v19: Voice Aid, Default Weak Floor (As Heard)",
+     "src": "audio/detector-05/v19-d40.flac",
+     "match_gain": 0.957455,
+     "match_db": -0.378
+    },
+    {
+     "index": 4,
+     "id": "pops",
+     "label": "v20: Default Weak Floor + New Pop Rules",
+     "src": "audio/detector-05/pops.flac",
+     "match_gain": 0.953147,
+     "match_db": -0.417
+    },
+    {
+     "index": 5,
+     "id": "pops-edges",
+     "label": "v20: Default Weak Floor + New Pop Rules + Word-Edge Pops",
+     "src": "audio/detector-05/pops-edges.flac",
+     "match_gain": 0.953147,
+     "match_db": -0.417
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v19-d70",
+     "label": "v19: Voice Aid + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-06/v19-d70.flac",
+     "match_gain": 0.99207,
+     "match_db": -0.069
+    },
+    {
+     "index": 3,
+     "id": "v19-d40",
+     "label": "v19: Voice Aid, Default Weak Floor (As Heard)",
+     "src": "audio/detector-06/v19-d40.flac",
+     "match_gain": 0.986377,
+     "match_db": -0.119
+    },
+    {
+     "index": 4,
+     "id": "pops",
+     "label": "v20: Default Weak Floor + New Pop Rules",
+     "src": "audio/detector-06/pops.flac",
+     "match_gain": 0.986602,
+     "match_db": -0.117
+    },
+    {
+     "index": 5,
+     "id": "pops-edges",
+     "label": "v20: Default Weak Floor + New Pop Rules + Word-Edge Pops",
+     "src": "audio/detector-06/pops-edges.flac",
+     "match_gain": 0.986223,
+     "match_db": -0.12
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.931085,
+     "match_db": -0.62
+    },
+    {
+     "index": 2,
+     "id": "v19-d70",
+     "label": "v19: Voice Aid + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-07/v19-d70.flac",
+     "match_gain": 0.997616,
+     "match_db": -0.021
+    },
+    {
+     "index": 3,
+     "id": "v19-d40",
+     "label": "v19: Voice Aid, Default Weak Floor (As Heard)",
+     "src": "audio/detector-07/v19-d40.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 4,
+     "id": "pops",
+     "label": "v20: Default Weak Floor + New Pop Rules",
+     "src": "audio/detector-07/pops.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "pops-edges",
+     "label": "v20: Default Weak Floor + New Pop Rules + Word-Edge Pops",
+     "src": "audio/detector-07/pops-edges.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  }
+ ]
+}
