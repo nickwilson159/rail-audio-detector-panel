@@ -1,0 +1,292 @@
+{
+ "pack_id": "savannah-fable-v14",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.615964,
+     "match_db": -4.209
+    },
+    {
+     "index": 2,
+     "id": "prev",
+     "label": "Previous: Balanced + R7 ±3 dB + De-Pop (v12)",
+     "src": "audio/detector-01/prev.flac",
+     "match_gain": 0.62128,
+     "match_db": -4.134
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "New: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-01/new.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "New + R7 ±3 dB Leveler",
+     "src": "audio/detector-01/new-lev.flac",
+     "match_gain": 0.716874,
+     "match_db": -2.891
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.812228,
+     "match_db": -1.806
+    },
+    {
+     "index": 2,
+     "id": "prev",
+     "label": "Previous: Balanced + R7 ±3 dB + De-Pop (v12)",
+     "src": "audio/detector-02/prev.flac",
+     "match_gain": 0.972917,
+     "match_db": -0.238
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "New: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-02/new.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "New + R7 ±3 dB Leveler",
+     "src": "audio/detector-02/new-lev.flac",
+     "match_gain": 0.807894,
+     "match_db": -1.853
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.668586,
+     "match_db": -3.497
+    },
+    {
+     "index": 2,
+     "id": "prev",
+     "label": "Previous: Balanced + R7 ±3 dB + De-Pop (v12)",
+     "src": "audio/detector-03/prev.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "New: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-03/new.flac",
+     "match_gain": 0.917424,
+     "match_db": -0.749
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "New + R7 ±3 dB Leveler",
+     "src": "audio/detector-03/new-lev.flac",
+     "match_gain": 0.89478,
+     "match_db": -0.966
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.782513,
+     "match_db": -2.13
+    },
+    {
+     "index": 2,
+     "id": "prev",
+     "label": "Previous: Balanced + R7 ±3 dB + De-Pop (v12)",
+     "src": "audio/detector-04/prev.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "New: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-04/new.flac",
+     "match_gain": 0.945983,
+     "match_db": -0.482
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "New + R7 ±3 dB Leveler",
+     "src": "audio/detector-04/new-lev.flac",
+     "match_gain": 0.816344,
+     "match_db": -1.763
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 0.914505,
+     "match_db": -0.776
+    },
+    {
+     "index": 2,
+     "id": "prev",
+     "label": "Previous: Balanced + R7 ±3 dB + De-Pop (v12)",
+     "src": "audio/detector-05/prev.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "New: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-05/new.flac",
+     "match_gain": 0.960431,
+     "match_db": -0.351
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "New + R7 ±3 dB Leveler",
+     "src": "audio/detector-05/new-lev.flac",
+     "match_gain": 0.841174,
+     "match_db": -1.502
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 0.854439,
+     "match_db": -1.366
+    },
+    {
+     "index": 2,
+     "id": "prev",
+     "label": "Previous: Balanced + R7 ±3 dB + De-Pop (v12)",
+     "src": "audio/detector-06/prev.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "New: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-06/new.flac",
+     "match_gain": 0.911347,
+     "match_db": -0.806
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "New + R7 ±3 dB Leveler",
+     "src": "audio/detector-06/new-lev.flac",
+     "match_gain": 0.77532,
+     "match_db": -2.21
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.792503,
+     "match_db": -2.02
+    },
+    {
+     "index": 2,
+     "id": "prev",
+     "label": "Previous: Balanced + R7 ±3 dB + De-Pop (v12)",
+     "src": "audio/detector-07/prev.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "new",
+     "label": "New: Pop Canceller + Smooth Gain",
+     "src": "audio/detector-07/new.flac",
+     "match_gain": 0.835767,
+     "match_db": -1.558
+    },
+    {
+     "index": 4,
+     "id": "new-lev",
+     "label": "New + R7 ±3 dB Leveler",
+     "src": "audio/detector-07/new-lev.flac",
+     "match_gain": 0.794006,
+     "match_db": -2.004
+    }
+   ]
+  }
+ ]
+}
