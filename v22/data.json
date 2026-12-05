@@ -1,0 +1,348 @@
+{
+ "pack_id": "savannah-fable-v22",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.636117,
+     "match_db": -3.929
+    },
+    {
+     "index": 2,
+     "id": "v20",
+     "label": "v20: Default Weak Floor + New Pop Rules (As Heard)",
+     "src": "audio/detector-01/v20.flac",
+     "match_gain": 0.836666,
+     "match_db": -1.549
+    },
+    {
+     "index": 3,
+     "id": "v21-d70",
+     "label": "v21 + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-01/v21-d70.flac",
+     "match_gain": 0.984786,
+     "match_db": -0.133
+    },
+    {
+     "index": 4,
+     "id": "min37",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 37 ms",
+     "src": "audio/detector-01/min37.flac",
+     "match_gain": 0.997614,
+     "match_db": -0.021
+    },
+    {
+     "index": 5,
+     "id": "min48",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 48 ms",
+     "src": "audio/detector-01/min48.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.894106,
+     "match_db": -0.972
+    },
+    {
+     "index": 2,
+     "id": "v20",
+     "label": "v20: Default Weak Floor + New Pop Rules (As Heard)",
+     "src": "audio/detector-02/v20.flac",
+     "match_gain": 0.956583,
+     "match_db": -0.386
+    },
+    {
+     "index": 3,
+     "id": "v21-d70",
+     "label": "v21 + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-02/v21-d70.flac",
+     "match_gain": 0.996654,
+     "match_db": -0.029
+    },
+    {
+     "index": 4,
+     "id": "min37",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 37 ms",
+     "src": "audio/detector-02/min37.flac",
+     "match_gain": 0.999761,
+     "match_db": -0.002
+    },
+    {
+     "index": 5,
+     "id": "min48",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 48 ms",
+     "src": "audio/detector-02/min48.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.784925,
+     "match_db": -2.103
+    },
+    {
+     "index": 2,
+     "id": "v20",
+     "label": "v20: Default Weak Floor + New Pop Rules (As Heard)",
+     "src": "audio/detector-03/v20.flac",
+     "match_gain": 0.977594,
+     "match_db": -0.197
+    },
+    {
+     "index": 3,
+     "id": "v21-d70",
+     "label": "v21 + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-03/v21-d70.flac",
+     "match_gain": 0.988786,
+     "match_db": -0.098
+    },
+    {
+     "index": 4,
+     "id": "min37",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 37 ms",
+     "src": "audio/detector-03/min37.flac",
+     "match_gain": 0.997559,
+     "match_db": -0.021
+    },
+    {
+     "index": 5,
+     "id": "min48",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 48 ms",
+     "src": "audio/detector-03/min48.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.951506,
+     "match_db": -0.432
+    },
+    {
+     "index": 2,
+     "id": "v20",
+     "label": "v20: Default Weak Floor + New Pop Rules (As Heard)",
+     "src": "audio/detector-04/v20.flac",
+     "match_gain": 0.995999,
+     "match_db": -0.035
+    },
+    {
+     "index": 3,
+     "id": "v21-d70",
+     "label": "v21 + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-04/v21-d70.flac",
+     "match_gain": 0.99796,
+     "match_db": -0.018
+    },
+    {
+     "index": 4,
+     "id": "min37",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 37 ms",
+     "src": "audio/detector-04/min37.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 5,
+     "id": "min48",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 48 ms",
+     "src": "audio/detector-04/min48.flac",
+     "match_gain": 0.996192,
+     "match_db": -0.033
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v20",
+     "label": "v20: Default Weak Floor + New Pop Rules (As Heard)",
+     "src": "audio/detector-05/v20.flac",
+     "match_gain": 0.953147,
+     "match_db": -0.417
+    },
+    {
+     "index": 3,
+     "id": "v21-d70",
+     "label": "v21 + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-05/v21-d70.flac",
+     "match_gain": 0.950571,
+     "match_db": -0.44
+    },
+    {
+     "index": 4,
+     "id": "min37",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 37 ms",
+     "src": "audio/detector-05/min37.flac",
+     "match_gain": 0.950026,
+     "match_db": -0.445
+    },
+    {
+     "index": 5,
+     "id": "min48",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 48 ms",
+     "src": "audio/detector-05/min48.flac",
+     "match_gain": 0.950026,
+     "match_db": -0.445
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v20",
+     "label": "v20: Default Weak Floor + New Pop Rules (As Heard)",
+     "src": "audio/detector-06/v20.flac",
+     "match_gain": 0.986602,
+     "match_db": -0.117
+    },
+    {
+     "index": 3,
+     "id": "v21-d70",
+     "label": "v21 + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-06/v21-d70.flac",
+     "match_gain": 0.991676,
+     "match_db": -0.073
+    },
+    {
+     "index": 4,
+     "id": "min37",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 37 ms",
+     "src": "audio/detector-06/min37.flac",
+     "match_gain": 0.992173,
+     "match_db": -0.068
+    },
+    {
+     "index": 5,
+     "id": "min48",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 48 ms",
+     "src": "audio/detector-06/min48.flac",
+     "match_gain": 0.992173,
+     "match_db": -0.068
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.931085,
+     "match_db": -0.62
+    },
+    {
+     "index": 2,
+     "id": "v20",
+     "label": "v20: Default Weak Floor + New Pop Rules (As Heard)",
+     "src": "audio/detector-07/v20.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "v21-d70",
+     "label": "v21 + Weak Floor 70% (As Heard)",
+     "src": "audio/detector-07/v21-d70.flac",
+     "match_gain": 0.998017,
+     "match_db": -0.017
+    },
+    {
+     "index": 4,
+     "id": "min37",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 37 ms",
+     "src": "audio/detector-07/min37.flac",
+     "match_gain": 0.998386,
+     "match_db": -0.014
+    },
+    {
+     "index": 5,
+     "id": "min48",
+     "label": "v22: Weak Floor 70% + Faint Highs Need 48 ms",
+     "src": "audio/detector-07/min48.flac",
+     "match_gain": 0.998163,
+     "match_db": -0.016
+    }
+   ]
+  }
+ ]
+}
