@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Railroad Radio Audio — v16 vs v18: Voice Highs and Deeper Floors, Both Levelers On</title>
+<style>
+  :root {
+    --bg: #0f1115; --panel: #171a21; --panel-2: #1f2430; --border: #2c3342;
+    --text: #e8ecf2; --muted: #98a2b3; --accent: #4f8cff; --accent-2: #22c55e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 20px; }
+  h1 { margin: 0 0 6px; font-size: 1.55rem; }
+  .sub { color: var(--muted); font-size: 0.94rem; margin: 0; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px; margin-bottom: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .tab { background: var(--panel); border: 1px solid var(--border); color: var(--text); padding: 8px 13px; border-radius: 8px; cursor: pointer; font-size: 0.9rem; }
+  .tab.active { border-color: var(--accent); background: #1a253a; font-weight: 600; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .controls-right { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .mode-bar { display: flex; gap: 4px; background: var(--panel-2); padding: 4px; border-radius: 8px; border: 1px solid var(--border); }
+  .mode-btn { background: transparent; border: none; color: var(--muted); padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 0.85rem; }
+  .mode-btn.active { background: var(--accent); color: #fff; font-weight: 600; }
+  .toggle-wrap { display: inline-flex; align-items: center; gap: 8px; background: var(--panel-2); border: 1px solid var(--border); padding: 6px 11px; border-radius: 8px; cursor: pointer; font-size: 0.85rem; user-select: none; }
+  .switch { position: relative; width: 34px; height: 20px; background: #374151; border-radius: 999px; transition: 0.15s; flex-shrink: 0; }
+  .switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: 0.15s; }
+  .toggle-wrap input { display: none; }
+  .toggle-wrap input:checked + .switch { background: var(--accent-2); }
+  .toggle-wrap input:checked + .switch::after { transform: translateX(14px); }
+  .tracks { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 18px 0; }
+  @media (max-width: 640px) { .tracks { grid-template-columns: repeat(2, 1fr); } }
+  .tbtn { background: var(--panel-2); border: 2px solid var(--border); color: var(--text); padding: 14px 10px; border-radius: 10px; cursor: pointer; transition: 0.12s; text-align: center; }
+  .tbtn:hover { border-color: #5a6a85; }
+  .tbtn.active { border-color: var(--accent); background: #1b2b4a; color: #fff; box-shadow: 0 0 0 2px rgba(79,140,255,0.25); }
+  .tbtn .num { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 2px; }
+  .tbtn.active .num { color: #a7c4ff; }
+  .tbtn .lbl { display: block; font-size: 1.02rem; font-weight: 700; }
+  .transport { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+  .play-btn { background: var(--accent); border: none; color: #fff; padding: 10px 18px; border-radius: 8px; font-weight: 600; cursor: pointer; min-width: 104px; }
+  .play-btn:disabled { opacity: 0.5; cursor: wait; }
+  input[type=range] { flex: 1; accent-color: var(--accent); cursor: pointer; }
+  .time { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 0.88rem; min-width: 96px; text-align: right; }
+  .status { font-size: 0.86rem; color: var(--muted); margin-top: 10px; min-height: 1.2em; }
+  .nav { display: flex; justify-content: space-between; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border); }
+  .btn { background: var(--panel-2); border: 1px solid var(--border); color: var(--text); padding: 9px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+  .btn:disabled { opacity: 0.4; cursor: default; }
+  .kbd { display: inline-block; padding: 1px 6px; border: 1px solid var(--border); border-radius: 4px; font-size: 0.78rem; color: var(--muted); background: var(--panel-2); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Railroad Radio Audio — v16 vs v18: Voice Highs and Deeper Floors, Both Levelers On</h1>
+    <p class="sub">7 weak Savannah defect detectors · 32 kbps mono Opus round-trip · Keys <span class="kbd">1</span>–<span class="kbd">4</span> switch seamlessly at the exact timestamp, <span class="kbd">Space</span> plays/pauses</p>
+  </header>
+
+  <div class="tabs" id="tabs"></div>
+
+  <div class="card">
+    <div class="row">
+      <div>
+        <h2 id="pageTitle" style="margin:0;font-size:1.2rem;">Loading…</h2>
+        <div id="pageDesc" class="sub"></div>
+      </div>
+      <div class="controls-right">
+        <label class="toggle-wrap" title="Play all variants on this page back-to-back automatically">
+          <input type="checkbox" id="seqToggle">
+          <span class="switch"></span>
+          <span>Play All in Order</span>
+        </label>
+        <div class="mode-bar" title="Toggle between approximate RMS level-match and fixed output level">
+          <button class="mode-btn" id="modeMatch">Level-Matched</button>
+          <button class="mode-btn active" id="modeFixed">Fixed Volume</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="tracks" id="tracks"></div>
+
+    <div class="transport">
+      <button class="play-btn" id="playBtn" disabled>Loading…</button>
+      <input type="range" id="seek" min="0" max="1000" value="0" step="1">
+      <div class="time" id="timeLbl">0:00 / 0:00</div>
+    </div>
+    <div class="status" id="statusLbl">Loading lossless clips…</div>
+
+    <div class="nav">
+      <button class="btn" id="prevBtn">← Previous Detector</button>
+      <button class="btn" id="nextBtn">Next Detector →</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+let curPage = 0;
+let curTrack = 0; // 0..3
+let mode = 'fixed';
+let playAllInOrder = false;
+
+let ctx = null;
+let buffers = {}; // slug -> [AudioBuffer x 4]
+let activeSources = []; // [{ src, gain }]
+let playing = false;
+let startCtxTime = 0;
+let offsetSec = 0;
+let rafId = null;
+
+function ensureCtx() {
+  if (!ctx) ctx = new (window.AudioContext || window.webkitAudioContext)();
+  if (ctx.state === 'suspended') ctx.resume();
+}
+function fmt(s) {
+  s = Math.max(0, s || 0);
+  const m = Math.floor(s / 60), r = Math.floor(s % 60);
+  return m + ':' + String(r).padStart(2, '0');
+}
+
+function stopAudio(keepOffset = true) {
+  if (playing && ctx && keepOffset) {
+    offsetSec = Math.min(DATA.pages[curPage].duration_s, offsetSec + (ctx.currentTime - startCtxTime));
+  }
+  for (const node of activeSources) {
+    try { node.src.onended = null; node.src.stop(); } catch (_) {}
+  }
+  activeSources = [];
+  playing = false;
+  if (rafId) cancelAnimationFrame(rafId);
+  document.getElementById('playBtn').textContent = 'Play';
+}
+
+function applyGains() {
+  if (!ctx) return;
+  const page = DATA.pages[curPage];
+  const now = ctx.currentTime;
+  page.variants.forEach((v, idx) => {
+    const node = activeSources[idx];
+    if (!node) return;
+    const g = (idx === curTrack) ? (mode === 'match' ? v.match_gain : 1.0) : 0.0;
+    node.gain.gain.setTargetAtTime(g, now, 0.008);
+  });
+}
+
+function startAudio() {
+  ensureCtx();
+  const page = DATA.pages[curPage];
+  const pbufs = buffers[page.id];
+  if (!pbufs) return;
+  stopAudio(false);
+  if (offsetSec >= page.duration_s - 0.05) offsetSec = 0;
+  startCtxTime = ctx.currentTime + 0.02;
+  activeSources = page.variants.map((v, idx) => {
+    const src = ctx.createBufferSource();
+    src.buffer = pbufs[idx];
+    const gain = ctx.createGain();
+    const g = (idx === curTrack) ? (mode === 'match' ? v.match_gain : 1.0) : 0.0;
+    gain.gain.setValueAtTime(g, ctx.currentTime);
+    src.connect(gain).connect(ctx.destination);
+    src.start(startCtxTime, offsetSec);
+    if (idx === 0) {
+      src.onended = () => {
+        if (!playing) return;
+        const elapsed = (ctx.currentTime - startCtxTime) + offsetSec;
+        if (elapsed < page.duration_s - 0.15) return;
+        if (playAllInOrder && curTrack < page.variants.length - 1) {
+          curTrack += 1;
+          offsetSec = 0;
+          renderTracks();
+          document.getElementById('statusLbl').textContent = `Playing in order (${curTrack + 1}/${page.variants.length}): ${page.variants[curTrack].label}`;
+          startAudio();
+        } else {
+          offsetSec = 0;
+          stopAudio(false);
+          updateTimeUI(0);
+          document.getElementById('statusLbl').textContent = playAllInOrder ? 'Finished playing all 4 tracks in order.' : 'Finished.';
+        }
+      };
+    }
+    return { src, gain };
+  });
+  playing = true;
+  document.getElementById('playBtn').textContent = 'Pause';
+  document.getElementById('statusLbl').textContent = playAllInOrder
+    ? `Playing in order (${curTrack + 1}/${page.variants.length}): ${page.variants[curTrack].label}`
+    : `Playing: ${page.variants[curTrack].label}`;
+  tick();
+}
+
+function tick() {
+  if (!playing) return;
+  const page = DATA.pages[curPage];
+  const t = Math.min(page.duration_s, Math.max(0, offsetSec + (ctx.currentTime - startCtxTime)));
+  updateTimeUI(t);
+  rafId = requestAnimationFrame(tick);
+}
+
+function updateTimeUI(t) {
+  const dur = DATA.pages[curPage].duration_s;
+  document.getElementById('seek').value = Math.round((t / dur) * 1000);
+  document.getElementById('timeLbl').textContent = fmt(t) + ' / ' + fmt(dur);
+}
+
+async function loadPageAudio(page) {
+  if (buffers[page.id]) return;
+  ensureCtx();
+  document.getElementById('playBtn').disabled = true;
+  document.getElementById('playBtn').textContent = 'Loading…';
+  document.getElementById('statusLbl').textContent = 'Decoding 4 lossless tracks for instant switching…';
+  const arr = await Promise.all(page.variants.map(async v => {
+    const resp = await fetch(v.src);
+    const ab = await resp.arrayBuffer();
+    return await ctx.decodeAudioData(ab);
+  }));
+  buffers[page.id] = arr;
+}
+
+function renderTabs() {
+  const el = document.getElementById('tabs');
+  el.innerHTML = '';
+  DATA.pages.forEach((p, i) => {
+    const b = document.createElement('button');
+    b.className = 'tab' + (i === curPage ? ' active' : '');
+    b.textContent = p.title;
+    b.onclick = () => selectPage(i);
+    el.appendChild(b);
+  });
+}
+
+function renderTracks() {
+  const page = DATA.pages[curPage];
+  const el = document.getElementById('tracks');
+  el.innerHTML = '';
+  page.variants.forEach((v, idx) => {
+    const b = document.createElement('button');
+    b.className = 'tbtn' + (idx === curTrack ? ' active' : '');
+    b.innerHTML = `<span class="num">${v.index}</span><span class="lbl">${v.label}</span>`;
+    b.onclick = () => {
+      curTrack = idx;
+      renderTracks();
+      if (playing) {
+        applyGains();
+        document.getElementById('statusLbl').textContent = playAllInOrder
+          ? `Playing in order (${curTrack + 1}/${page.variants.length}): ${v.label}`
+          : `Playing: ${v.label}`;
+      } else if (buffers[page.id]) {
+        startAudio();
+      }
+    };
+    el.appendChild(b);
+  });
+}
+
+async function selectPage(i) {
+  stopAudio(false);
+  curPage = i;
+  curTrack = 0;
+  offsetSec = 0;
+  const page = DATA.pages[curPage];
+  document.getElementById('pageTitle').textContent = `${page.title} of ${DATA.pages.length}`;
+  document.getElementById('pageDesc').textContent = page.description;
+  renderTabs();
+  renderTracks();
+  updateTimeUI(0);
+  document.getElementById('prevBtn').disabled = curPage === 0;
+  document.getElementById('nextBtn').disabled = curPage === DATA.pages.length - 1;
+  try {
+    await loadPageAudio(page);
+    if (DATA.pages[curPage].id === page.id) {
+      document.getElementById('playBtn').disabled = false;
+      document.getElementById('playBtn').textContent = 'Play';
+      document.getElementById('statusLbl').textContent = 'Ready — click Play or press 1–4 to switch tracks seamlessly.';
+    }
+  } catch (e) {
+    document.getElementById('statusLbl').textContent = 'Audio load error: ' + e.message;
+  }
+}
+
+document.getElementById('playBtn').onclick = () => {
+  if (playing) stopAudio(true);
+  else {
+    if (playAllInOrder && offsetSec === 0) { curTrack = 0; renderTracks(); }
+    startAudio();
+  }
+};
+document.getElementById('seqToggle').onchange = (e) => {
+  playAllInOrder = e.target.checked;
+  if (playing) {
+    const page = DATA.pages[curPage];
+    document.getElementById('statusLbl').textContent = playAllInOrder
+      ? `Playing in order (${curTrack + 1}/${page.variants.length}): ${page.variants[curTrack].label}`
+      : `Playing: ${page.variants[curTrack].label}`;
+  }
+};
+document.getElementById('seek').oninput = (e) => {
+  const dur = DATA.pages[curPage].duration_s;
+  offsetSec = (Number(e.target.value) / 1000) * dur;
+  updateTimeUI(offsetSec);
+  if (playing) startAudio();
+};
+document.getElementById('modeMatch').onclick = () => {
+  mode = 'match';
+  document.getElementById('modeMatch').classList.add('active');
+  document.getElementById('modeFixed').classList.remove('active');
+  applyGains();
+};
+document.getElementById('modeFixed').onclick = () => {
+  mode = 'fixed';
+  document.getElementById('modeFixed').classList.add('active');
+  document.getElementById('modeMatch').classList.remove('active');
+  applyGains();
+};
+document.getElementById('prevBtn').onclick = () => { if (curPage > 0) selectPage(curPage - 1); };
+document.getElementById('nextBtn').onclick = () => { if (curPage < DATA.pages.length - 1) selectPage(curPage + 1); };
+
+document.addEventListener('keydown', (e) => {
+  if (e.code === 'Space') { e.preventDefault(); document.getElementById('playBtn').click(); }
+  if (['1','2','3','4'].includes(e.key)) {
+    const idx = Number(e.key) - 1;
+    curTrack = idx;
+    renderTracks();
+    if (playing) applyGains(); else if (buffers[DATA.pages[curPage].id]) startAudio();
+  }
+});
+
+fetch('data.json').then(r => r.json()).then(d => { DATA = d; selectPage(0); });
+</script>
+</body>
+</html>

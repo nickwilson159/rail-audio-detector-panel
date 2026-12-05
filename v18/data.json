@@ -1,0 +1,404 @@
+{
+ "pack_id": "savannah-fable-v18",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.575632,
+     "match_db": -4.797
+    },
+    {
+     "index": 2,
+     "id": "v16",
+     "label": "v16 + Both Levelers: As Heard",
+     "src": "audio/detector-01/v16.flac",
+     "match_gain": 0.808185,
+     "match_db": -1.85
+    },
+    {
+     "index": 3,
+     "id": "aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost",
+     "src": "audio/detector-01/aid.flac",
+     "match_gain": 0.78206,
+     "match_db": -2.135
+    },
+    {
+     "index": 4,
+     "id": "follow",
+     "label": "v18 + Highs Follow Voice 50%",
+     "src": "audio/detector-01/follow.flac",
+     "match_gain": 0.768626,
+     "match_db": -2.286
+    },
+    {
+     "index": 5,
+     "id": "follow-d70",
+     "label": "v18 + Highs Follow 50% + Deeper Weak Floor (70%)",
+     "src": "audio/detector-01/follow-d70.flac",
+     "match_gain": 0.893531,
+     "match_db": -0.978
+    },
+    {
+     "index": 6,
+     "id": "follow-d100",
+     "label": "v18 + Highs Follow 50% + Full Depth Everywhere",
+     "src": "audio/detector-01/follow-d100.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.880605,
+     "match_db": -1.104
+    },
+    {
+     "index": 2,
+     "id": "v16",
+     "label": "v16 + Both Levelers: As Heard",
+     "src": "audio/detector-02/v16.flac",
+     "match_gain": 0.956972,
+     "match_db": -0.382
+    },
+    {
+     "index": 3,
+     "id": "aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost",
+     "src": "audio/detector-02/aid.flac",
+     "match_gain": 0.94345,
+     "match_db": -0.506
+    },
+    {
+     "index": 4,
+     "id": "follow",
+     "label": "v18 + Highs Follow Voice 50%",
+     "src": "audio/detector-02/follow.flac",
+     "match_gain": 0.94412,
+     "match_db": -0.499
+    },
+    {
+     "index": 5,
+     "id": "follow-d70",
+     "label": "v18 + Highs Follow 50% + Deeper Weak Floor (70%)",
+     "src": "audio/detector-02/follow-d70.flac",
+     "match_gain": 0.977329,
+     "match_db": -0.199
+    },
+    {
+     "index": 6,
+     "id": "follow-d100",
+     "label": "v18 + Highs Follow 50% + Full Depth Everywhere",
+     "src": "audio/detector-02/follow-d100.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.745493,
+     "match_db": -2.551
+    },
+    {
+     "index": 2,
+     "id": "v16",
+     "label": "v16 + Both Levelers: As Heard",
+     "src": "audio/detector-03/v16.flac",
+     "match_gain": 0.976737,
+     "match_db": -0.204
+    },
+    {
+     "index": 3,
+     "id": "aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost",
+     "src": "audio/detector-03/aid.flac",
+     "match_gain": 0.953056,
+     "match_db": -0.418
+    },
+    {
+     "index": 4,
+     "id": "follow",
+     "label": "v18 + Highs Follow Voice 50%",
+     "src": "audio/detector-03/follow.flac",
+     "match_gain": 0.944053,
+     "match_db": -0.5
+    },
+    {
+     "index": 5,
+     "id": "follow-d70",
+     "label": "v18 + Highs Follow 50% + Deeper Weak Floor (70%)",
+     "src": "audio/detector-03/follow-d70.flac",
+     "match_gain": 0.951371,
+     "match_db": -0.433
+    },
+    {
+     "index": 6,
+     "id": "follow-d100",
+     "label": "v18 + Highs Follow 50% + Full Depth Everywhere",
+     "src": "audio/detector-03/follow-d100.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.906739,
+     "match_db": -0.85
+    },
+    {
+     "index": 2,
+     "id": "v16",
+     "label": "v16 + Both Levelers: As Heard",
+     "src": "audio/detector-04/v16.flac",
+     "match_gain": 0.954957,
+     "match_db": -0.4
+    },
+    {
+     "index": 3,
+     "id": "aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost",
+     "src": "audio/detector-04/aid.flac",
+     "match_gain": 0.951424,
+     "match_db": -0.433
+    },
+    {
+     "index": 4,
+     "id": "follow",
+     "label": "v18 + Highs Follow Voice 50%",
+     "src": "audio/detector-04/follow.flac",
+     "match_gain": 0.948326,
+     "match_db": -0.461
+    },
+    {
+     "index": 5,
+     "id": "follow-d70",
+     "label": "v18 + Highs Follow 50% + Deeper Weak Floor (70%)",
+     "src": "audio/detector-04/follow-d70.flac",
+     "match_gain": 0.951647,
+     "match_db": -0.43
+    },
+    {
+     "index": 6,
+     "id": "follow-d100",
+     "label": "v18 + Highs Follow 50% + Full Depth Everywhere",
+     "src": "audio/detector-04/follow-d100.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v16",
+     "label": "v16 + Both Levelers: As Heard",
+     "src": "audio/detector-05/v16.flac",
+     "match_gain": 0.957452,
+     "match_db": -0.378
+    },
+    {
+     "index": 3,
+     "id": "aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost",
+     "src": "audio/detector-05/aid.flac",
+     "match_gain": 0.957455,
+     "match_db": -0.378
+    },
+    {
+     "index": 4,
+     "id": "follow",
+     "label": "v18 + Highs Follow Voice 50%",
+     "src": "audio/detector-05/follow.flac",
+     "match_gain": 0.957455,
+     "match_db": -0.378
+    },
+    {
+     "index": 5,
+     "id": "follow-d70",
+     "label": "v18 + Highs Follow 50% + Deeper Weak Floor (70%)",
+     "src": "audio/detector-05/follow-d70.flac",
+     "match_gain": 0.954015,
+     "match_db": -0.409
+    },
+    {
+     "index": 6,
+     "id": "follow-d100",
+     "label": "v18 + Highs Follow 50% + Full Depth Everywhere",
+     "src": "audio/detector-05/follow-d100.flac",
+     "match_gain": 0.954908,
+     "match_db": -0.401
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 2,
+     "id": "v16",
+     "label": "v16 + Both Levelers: As Heard",
+     "src": "audio/detector-06/v16.flac",
+     "match_gain": 0.98628,
+     "match_db": -0.12
+    },
+    {
+     "index": 3,
+     "id": "aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost",
+     "src": "audio/detector-06/aid.flac",
+     "match_gain": 0.986377,
+     "match_db": -0.119
+    },
+    {
+     "index": 4,
+     "id": "follow",
+     "label": "v18 + Highs Follow Voice 50%",
+     "src": "audio/detector-06/follow.flac",
+     "match_gain": 0.986264,
+     "match_db": -0.12
+    },
+    {
+     "index": 5,
+     "id": "follow-d70",
+     "label": "v18 + Highs Follow 50% + Deeper Weak Floor (70%)",
+     "src": "audio/detector-06/follow-d70.flac",
+     "match_gain": 0.991902,
+     "match_db": -0.071
+    },
+    {
+     "index": 6,
+     "id": "follow-d100",
+     "label": "v18 + Highs Follow 50% + Full Depth Everywhere",
+     "src": "audio/detector-06/follow-d100.flac",
+     "match_gain": 0.987877,
+     "match_db": -0.106
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.929216,
+     "match_db": -0.638
+    },
+    {
+     "index": 2,
+     "id": "v16",
+     "label": "v16 + Both Levelers: As Heard",
+     "src": "audio/detector-07/v16.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 3,
+     "id": "aid",
+     "label": "v18: Voice Aid + Whole-Voice Boost",
+     "src": "audio/detector-07/aid.flac",
+     "match_gain": 0.997993,
+     "match_db": -0.017
+    },
+    {
+     "index": 4,
+     "id": "follow",
+     "label": "v18 + Highs Follow Voice 50%",
+     "src": "audio/detector-07/follow.flac",
+     "match_gain": 0.997861,
+     "match_db": -0.019
+    },
+    {
+     "index": 5,
+     "id": "follow-d70",
+     "label": "v18 + Highs Follow 50% + Deeper Weak Floor (70%)",
+     "src": "audio/detector-07/follow-d70.flac",
+     "match_gain": 0.995065,
+     "match_db": -0.043
+    },
+    {
+     "index": 6,
+     "id": "follow-d100",
+     "label": "v18 + Highs Follow 50% + Full Depth Everywhere",
+     "src": "audio/detector-07/follow-d100.flac",
+     "match_gain": 0.999172,
+     "match_db": -0.007
+    }
+   ]
+  }
+ ]
+}
