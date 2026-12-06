@@ -1,0 +1,468 @@
+{
+ "pack_id": "savannah-fable-v23",
+ "pages": [
+  {
+   "id": "detector-01",
+   "index": 1,
+   "title": "Detector 1",
+   "description": "MP 407.3 — Very weak distant detector (\"zero defects, repeat… detector out\")",
+   "duration_s": 17.24,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-01/ref.flac",
+     "match_gain": 0.567711,
+     "match_db": -4.917
+    },
+    {
+     "index": 2,
+     "id": "railcast",
+     "label": "Railcast (As Heard on the Final Page)",
+     "src": "audio/detector-01/railcast.flac",
+     "match_gain": 0.892463,
+     "match_db": -0.988
+    },
+    {
+     "index": 3,
+     "id": "tone",
+     "label": "Railcast + Receiver Tone Match",
+     "src": "audio/detector-01/tone.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 4,
+     "id": "ceiling",
+     "label": "Ceiling: Railcast If the Gate Knew the Words",
+     "src": "audio/detector-01/ceiling.flac",
+     "match_gain": 0.783122,
+     "match_db": -2.123
+    },
+    {
+     "index": 5,
+     "id": "clean",
+     "label": "Clean Copy, Same Words (defectdetector.net)",
+     "src": "audio/detector-01/clean.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 6,
+     "id": "pops",
+     "label": "Railcast + Refined Pop Rules",
+     "src": "audio/detector-01/pops.flac",
+     "match_gain": 0.85206,
+     "match_db": -1.391
+    },
+    {
+     "index": 7,
+     "id": "both",
+     "label": "Railcast + Refined Pop Rules + Receiver Tone Match",
+     "src": "audio/detector-01/both.flac",
+     "match_gain": 0.959328,
+     "match_db": -0.361
+    }
+   ]
+  },
+  {
+   "id": "detector-02",
+   "index": 2,
+   "title": "Detector 2",
+   "description": "MP 378.0 — Very weak distant detector (\"Track 1, 476 axles\")",
+   "duration_s": 20.38,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-02/ref.flac",
+     "match_gain": 0.799374,
+     "match_db": -1.945
+    },
+    {
+     "index": 2,
+     "id": "railcast",
+     "label": "Railcast (As Heard on the Final Page)",
+     "src": "audio/detector-02/railcast.flac",
+     "match_gain": 0.894048,
+     "match_db": -0.973
+    },
+    {
+     "index": 3,
+     "id": "tone",
+     "label": "Railcast + Receiver Tone Match",
+     "src": "audio/detector-02/tone.flac",
+     "match_gain": 0.999913,
+     "match_db": -0.001
+    },
+    {
+     "index": 4,
+     "id": "ceiling",
+     "label": "Ceiling: Railcast If the Gate Knew the Words",
+     "src": "audio/detector-02/ceiling.flac",
+     "match_gain": 0.884285,
+     "match_db": -1.068
+    },
+    {
+     "index": 5,
+     "id": "clean",
+     "label": "Clean Copy, Same Words (defectdetector.net)",
+     "src": "audio/detector-02/clean.flac",
+     "match_gain": 0.999913,
+     "match_db": -0.001
+    },
+    {
+     "index": 6,
+     "id": "pops",
+     "label": "Railcast + Refined Pop Rules",
+     "src": "audio/detector-02/pops.flac",
+     "match_gain": 0.892429,
+     "match_db": -0.989
+    },
+    {
+     "index": 7,
+     "id": "both",
+     "label": "Railcast + Refined Pop Rules + Receiver Tone Match",
+     "src": "audio/detector-02/both.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-03",
+   "index": 3,
+   "title": "Detector 3",
+   "description": "MP 379.x — Weak stepped-on pair with startup tone & FM bursts",
+   "duration_s": 21.66,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-03/ref.flac",
+     "match_gain": 0.672593,
+     "match_db": -3.445
+    },
+    {
+     "index": 2,
+     "id": "railcast",
+     "label": "Railcast (As Heard on the Final Page)",
+     "src": "audio/detector-03/railcast.flac",
+     "match_gain": 0.856888,
+     "match_db": -1.342
+    },
+    {
+     "index": 3,
+     "id": "tone",
+     "label": "Railcast + Receiver Tone Match",
+     "src": "audio/detector-03/tone.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 4,
+     "id": "ceiling",
+     "label": "Ceiling: Railcast If the Gate Knew the Words",
+     "src": "audio/detector-03/ceiling.flac",
+     "match_gain": 0.860812,
+     "match_db": -1.302
+    },
+    {
+     "index": 5,
+     "id": "clean",
+     "label": "Clean Copy, Same Words (defectdetector.net)",
+     "src": "audio/detector-03/clean.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 6,
+     "id": "pops",
+     "label": "Railcast + Refined Pop Rules",
+     "src": "audio/detector-03/pops.flac",
+     "match_gain": 0.848931,
+     "match_db": -1.423
+    },
+    {
+     "index": 7,
+     "id": "both",
+     "label": "Railcast + Refined Pop Rules + Receiver Tone Match",
+     "src": "audio/detector-03/both.flac",
+     "match_gain": 0.992179,
+     "match_db": -0.068
+    }
+   ]
+  },
+  {
+   "id": "detector-04",
+   "index": 4,
+   "title": "Detector 4",
+   "description": "MP 386.5 — Weak far-corridor detector with startup tone & FM popping",
+   "duration_s": 22.08,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-04/ref.flac",
+     "match_gain": 0.855518,
+     "match_db": -1.355
+    },
+    {
+     "index": 2,
+     "id": "railcast",
+     "label": "Railcast (As Heard on the Final Page)",
+     "src": "audio/detector-04/railcast.flac",
+     "match_gain": 0.895696,
+     "match_db": -0.957
+    },
+    {
+     "index": 3,
+     "id": "tone",
+     "label": "Railcast + Receiver Tone Match",
+     "src": "audio/detector-04/tone.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 4,
+     "id": "ceiling",
+     "label": "Ceiling: Railcast If the Gate Knew the Words",
+     "src": "audio/detector-04/ceiling.flac",
+     "match_gain": 0.89291,
+     "match_db": -0.984
+    },
+    {
+     "index": 5,
+     "id": "clean",
+     "label": "Clean Copy, Same Words (defectdetector.net)",
+     "src": "audio/detector-04/clean.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 6,
+     "id": "pops",
+     "label": "Railcast + Refined Pop Rules",
+     "src": "audio/detector-04/pops.flac",
+     "match_gain": 0.862292,
+     "match_db": -1.287
+    },
+    {
+     "index": 7,
+     "id": "both",
+     "label": "Railcast + Refined Pop Rules + Receiver Tone Match",
+     "src": "audio/detector-04/both.flac",
+     "match_gain": 0.992943,
+     "match_db": -0.062
+    }
+   ]
+  },
+  {
+   "id": "detector-05",
+   "index": 5,
+   "title": "Detector 5",
+   "description": "MP 364.1 — Moderately weak detector (\"CSX… 24 axles… end of transmission\")",
+   "duration_s": 19.22,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-05/ref.flac",
+     "match_gain": 0.899229,
+     "match_db": -0.923
+    },
+    {
+     "index": 2,
+     "id": "railcast",
+     "label": "Railcast (As Heard on the Final Page)",
+     "src": "audio/detector-05/railcast.flac",
+     "match_gain": 0.854291,
+     "match_db": -1.368
+    },
+    {
+     "index": 3,
+     "id": "tone",
+     "label": "Railcast + Receiver Tone Match",
+     "src": "audio/detector-05/tone.flac",
+     "match_gain": 0.969467,
+     "match_db": -0.269
+    },
+    {
+     "index": 4,
+     "id": "ceiling",
+     "label": "Ceiling: Railcast If the Gate Knew the Words",
+     "src": "audio/detector-05/ceiling.flac",
+     "match_gain": 0.850509,
+     "match_db": -1.406
+    },
+    {
+     "index": 5,
+     "id": "clean",
+     "label": "Clean Copy, Same Words (defectdetector.net)",
+     "src": "audio/detector-05/clean.flac",
+     "match_gain": 0.969467,
+     "match_db": -0.269
+    },
+    {
+     "index": 6,
+     "id": "pops",
+     "label": "Railcast + Refined Pop Rules",
+     "src": "audio/detector-05/pops.flac",
+     "match_gain": 0.871973,
+     "match_db": -1.19
+    },
+    {
+     "index": 7,
+     "id": "both",
+     "label": "Railcast + Refined Pop Rules + Receiver Tone Match",
+     "src": "audio/detector-05/both.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  },
+  {
+   "id": "detector-06",
+   "index": 6,
+   "title": "Detector 6",
+   "description": "MP 355.8 — Moderately weak detector with speed readout",
+   "duration_s": 21.48,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-06/ref.flac",
+     "match_gain": 0.883321,
+     "match_db": -1.078
+    },
+    {
+     "index": 2,
+     "id": "railcast",
+     "label": "Railcast (As Heard on the Final Page)",
+     "src": "audio/detector-06/railcast.flac",
+     "match_gain": 0.876407,
+     "match_db": -1.146
+    },
+    {
+     "index": 3,
+     "id": "tone",
+     "label": "Railcast + Receiver Tone Match",
+     "src": "audio/detector-06/tone.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 4,
+     "id": "ceiling",
+     "label": "Ceiling: Railcast If the Gate Knew the Words",
+     "src": "audio/detector-06/ceiling.flac",
+     "match_gain": 0.874935,
+     "match_db": -1.16
+    },
+    {
+     "index": 5,
+     "id": "clean",
+     "label": "Clean Copy, Same Words (defectdetector.net)",
+     "src": "audio/detector-06/clean.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    },
+    {
+     "index": 6,
+     "id": "pops",
+     "label": "Railcast + Refined Pop Rules",
+     "src": "audio/detector-06/pops.flac",
+     "match_gain": 0.873864,
+     "match_db": -1.171
+    },
+    {
+     "index": 7,
+     "id": "both",
+     "label": "Railcast + Refined Pop Rules + Receiver Tone Match",
+     "src": "audio/detector-06/both.flac",
+     "match_gain": 0.999179,
+     "match_db": -0.007
+    }
+   ]
+  },
+  {
+   "id": "detector-07",
+   "index": 7,
+   "title": "Detector 7",
+   "description": "MP 282.5 — Moderately weak female-voice detector with 120 Hz mains buzz",
+   "duration_s": 20.74,
+   "variants": [
+    {
+     "index": 1,
+     "id": "ref",
+     "label": "Reference",
+     "src": "audio/detector-07/ref.flac",
+     "match_gain": 0.776766,
+     "match_db": -2.194
+    },
+    {
+     "index": 2,
+     "id": "railcast",
+     "label": "Railcast (As Heard on the Final Page)",
+     "src": "audio/detector-07/railcast.flac",
+     "match_gain": 0.832727,
+     "match_db": -1.59
+    },
+    {
+     "index": 3,
+     "id": "lock",
+     "label": "Railcast + Interferer Tone Lock",
+     "src": "audio/detector-07/lock.flac",
+     "match_gain": 0.869182,
+     "match_db": -1.218
+    },
+    {
+     "index": 4,
+     "id": "tone",
+     "label": "Railcast + Interferer Tone Lock + Receiver Tone Match",
+     "src": "audio/detector-07/tone.flac",
+     "match_gain": 0.98743,
+     "match_db": -0.11
+    },
+    {
+     "index": 5,
+     "id": "ceiling",
+     "label": "Ceiling: Railcast If the Gate Knew the Words",
+     "src": "audio/detector-07/ceiling.flac",
+     "match_gain": 0.885,
+     "match_db": -1.061
+    },
+    {
+     "index": 6,
+     "id": "clean",
+     "label": "Clean Copy, Same Words (defectdetector.net)",
+     "src": "audio/detector-07/clean.flac",
+     "match_gain": 0.98743,
+     "match_db": -0.11
+    },
+    {
+     "index": 7,
+     "id": "pops",
+     "label": "Railcast + Interferer Tone Lock + Refined Pop Rules",
+     "src": "audio/detector-07/pops.flac",
+     "match_gain": 0.889905,
+     "match_db": -1.013
+    },
+    {
+     "index": 8,
+     "id": "both",
+     "label": "Railcast + Interferer Tone Lock + Refined Pop Rules + Receiver Tone Match",
+     "src": "audio/detector-07/both.flac",
+     "match_gain": 1.0,
+     "match_db": 0.0
+    }
+   ]
+  }
+ ]
+}
