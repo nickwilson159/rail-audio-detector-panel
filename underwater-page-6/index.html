@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Squelch Tails Back</title>
+<style>
+:root { color-scheme: light dark; --z: #1d6fc4; --line: #ccc; --card: #fff; }
+body { font: 16px/1.5 system-ui, sans-serif; margin: 1.5rem auto 3rem; max-width: 46rem; padding: 0 1rem; color: #1b1b1b; background: #f7f7f7; }
+h1 { font-size: 1.5rem; margin: 0 0 .75rem; } h2 { font-size: 1.2rem; margin: 2rem 0 .75rem; } h3 { font-size: 1.05rem; margin: 0; } section p { margin: .2rem 0 .7rem; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: .8rem 1rem 1rem; margin: 0 0 .9rem; }
+.strip input { width: 100%; height: 2.2rem; margin: 0; display: block; } .zones { position: relative; height: .55rem; margin: 0 .5rem; background: rgba(128,128,128,.28); border-radius: .3rem; overflow: hidden; } .zones i { position: absolute; top: 0; bottom: 0; background: var(--z); }
+.row { display: flex; flex-wrap: wrap; gap: .6rem .9rem; align-items: center; margin-top: .6rem; } output { min-width: 2.6rem; font-variant-numeric: tabular-nums; }
+button, .seg span { font: inherit; min-height: 2.75rem; box-sizing: border-box; padding: .5rem 1rem; border: 1px solid var(--line); border-radius: .5rem; background: transparent; color: inherit; cursor: pointer; } .play { min-width: 6.5rem; background: var(--z); border-color: var(--z); color: #fff; }
+.seg { display: inline-flex; flex-wrap: wrap; } .seg label { position: relative; } .seg input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; } .seg span { display: flex; align-items: center; border-radius: 0; margin-left: -1px; }
+.seg label:first-child span { border-radius: .5rem 0 0 .5rem; margin-left: 0; } .seg label:last-child span { border-radius: 0 .5rem .5rem 0; } .seg input:checked + span { background: var(--z); color: #fff; border-color: var(--z); } .seg input:focus-visible + span, button:focus-visible { outline: 3px solid var(--z); outline-offset: 2px; }
+.plain label { display: block; margin-top: .7rem; } .plain audio { display: block; width: 100%; } .key { display: inline-block; width: 1.6rem; height: .55rem; background: var(--z); border-radius: .3rem; vertical-align: middle; } #notes { width: 100%; box-sizing: border-box; font: inherit; padding: .6rem; margin-bottom: .6rem; } #trouble { font-weight: 600; }
+@media (prefers-color-scheme: dark) { :root { --z: #3f8fe0; --line: #444; --card: #222; } body { background: #161616; color: #eee; } }
+</style></head><body>
+<h1>Squelch Tails Back</h1>
+<p>The new version you called spot on, with one change: every transmission ends with its squelch tail again, always at the same level. Nothing else is different.</p>
+<ul><li><b>Before:</b> as on page five, some tails almost gone.</li><li><b>Full Tails:</b> all of them as loud as the good ones on page five.</li><li><b>Softer Tails:</b> all of them a bit quieter than that.</li></ul>
+<p>The blue ticks show where the tails are. Press Play and flip while it runs. Squelch blips with nobody talking stay as they were.</p>
+<p>No sound? Check the ring switch of an iPhone, or <button type="button" id="plain">Use Plain Players</button></p>
+<p id="trouble" role="status"></p>
+<h2>Tails That Were Almost Gone</h2><section data-n="1" data-len="27.64" data-v="before,full,soft"><h3>1. Caesars Head CSX <small>(28 seconds)</small></h3><p>The worst one: four of its tails were nearly silent.</p>
+<div class="strip"><div class="zones" aria-hidden="true"><i style="left:41.94%;width:.9%"></i><i style="left:61.95%;width:.9%"></i><i style="left:84.49%;width:.9%"></i><i style="left:99.10%;width:.9%"></i></div><input type="range" min="0" max="27.64" step="0.05" value="0" aria-label="Position in stretch 1"></div>
+<div class="row"><button type="button" class="play">Play</button><output>0:00</output><span class="seg v"><label><input type="radio" name="v1" value="before"><span>Before</span></label><label><input type="radio" name="v1" value="full" checked><span>Full Tails</span></label><label><input type="radio" name="v1" value="soft"><span>Softer Tails</span></label></span></div>
+<div class="row"><button type="button" class="mark">Mark This Spot</button></div></section><section data-n="2" data-len="26.64" data-v="before,full,soft"><h3>2. North Jersey Freight, Busy Channel <small>(27 seconds)</small></h3><p>Some tails were fine, some almost gone.</p>
+<div class="strip"><div class="zones" aria-hidden="true"><i style="left:3.95%;width:.9%"></i><i style="left:26.47%;width:.9%"></i><i style="left:50.50%;width:.9%"></i><i style="left:64.59%;width:.9%"></i><i style="left:75.34%;width:.9%"></i><i style="left:89.06%;width:.9%"></i><i style="left:99.04%;width:.9%"></i></div><input type="range" min="0" max="26.64" step="0.05" value="0" aria-label="Position in stretch 2"></div>
+<div class="row"><button type="button" class="play">Play</button><output>0:00</output><span class="seg v"><label><input type="radio" name="v2" value="before"><span>Before</span></label><label><input type="radio" name="v2" value="full" checked><span>Full Tails</span></label><label><input type="radio" name="v2" value="soft"><span>Softer Tails</span></label></span></div>
+<div class="row"><button type="button" class="mark">Mark This Spot</button></div></section><section data-n="3" data-len="28.18" data-v="before,full,soft"><h3>3. Springfield <small>(28 seconds)</small></h3><p>Weak voices whose tails had faded.</p>
+<div class="strip"><div class="zones" aria-hidden="true"><i style="left:6.56%;width:.9%"></i><i style="left:32.65%;width:.9%"></i><i style="left:38.96%;width:.9%"></i><i style="left:56.01%;width:.9%"></i><i style="left:66.89%;width:.9%"></i><i style="left:79.87%;width:.9%"></i><i style="left:98.94%;width:.9%"></i></div><input type="range" min="0" max="28.18" step="0.05" value="0" aria-label="Position in stretch 3"></div>
+<div class="row"><button type="button" class="play">Play</button><output>0:00</output><span class="seg v"><label><input type="radio" name="v3" value="before"><span>Before</span></label><label><input type="radio" name="v3" value="full" checked><span>Full Tails</span></label><label><input type="radio" name="v3" value="soft"><span>Softer Tails</span></label></span></div>
+<div class="row"><button type="button" class="mark">Mark This Spot</button></div></section><section data-n="4" data-len="30.93" data-v="before,full,soft"><h3>4. Tonawanda, the Weakest of All <small>(31 seconds)</small></h3><p>Barely there answers. One tail was lost completely.</p>
+<div class="strip"><div class="zones" aria-hidden="true"><i style="left:5.84%;width:.9%"></i><i style="left:51.98%;width:.9%"></i><i style="left:64.17%;width:.9%"></i><i style="left:86.38%;width:.9%"></i><i style="left:90.85%;width:.9%"></i><i style="left:99.18%;width:.9%"></i></div><input type="range" min="0" max="30.93" step="0.05" value="0" aria-label="Position in stretch 4"></div>
+<div class="row"><button type="button" class="play">Play</button><output>0:00</output><span class="seg v"><label><input type="radio" name="v4" value="before"><span>Before</span></label><label><input type="radio" name="v4" value="full" checked><span>Full Tails</span></label><label><input type="radio" name="v4" value="soft"><span>Softer Tails</span></label></span></div>
+<div class="row"><button type="button" class="mark">Mark This Spot</button></div></section><h2>Clear Signals</h2><section data-n="5" data-len="18.60" data-v="before,full,soft"><h3>5. Savannah CSX, Clear Talkers <small>(19 seconds)</small></h3><p>The first tail was gone, the others were fine.</p>
+<div class="strip"><div class="zones" aria-hidden="true"><i style="left:29.93%;width:.9%"></i><i style="left:36.60%;width:.9%"></i><i style="left:63.82%;width:.9%"></i><i style="left:72.51%;width:.9%"></i><i style="left:83.31%;width:.9%"></i><i style="left:97.46%;width:.9%"></i></div><input type="range" min="0" max="18.60" step="0.05" value="0" aria-label="Position in stretch 5"></div>
+<div class="row"><button type="button" class="play">Play</button><output>0:00</output><span class="seg v"><label><input type="radio" name="v5" value="before"><span>Before</span></label><label><input type="radio" name="v5" value="full" checked><span>Full Tails</span></label><label><input type="radio" name="v5" value="soft"><span>Softer Tails</span></label></span></div>
+<div class="row"><button type="button" class="mark">Mark This Spot</button></div></section><section data-n="6" data-len="19.60" data-v="before,full,soft"><h3>6. Springfield, Clear Talkers <small>(20 seconds)</small></h3><p>The second tail was too quiet.</p>
+<div class="strip"><div class="zones" aria-hidden="true"><i style="left:55.27%;width:.9%"></i><i style="left:76.31%;width:.9%"></i><i style="left:98.10%;width:.9%"></i></div><input type="range" min="0" max="19.60" step="0.05" value="0" aria-label="Position in stretch 6"></div>
+<div class="row"><button type="button" class="play">Play</button><output>0:00</output><span class="seg v"><label><input type="radio" name="v6" value="before"><span>Before</span></label><label><input type="radio" name="v6" value="full" checked><span>Full Tails</span></label><label><input type="radio" name="v6" value="soft"><span>Softer Tails</span></label></span></div>
+<div class="row"><button type="button" class="mark">Mark This Spot</button></div></section>
+<h2>Which Tails Sound Right?</h2><section><div class="row" style="margin-top:0"><span class="seg"><label><input type="radio" name="tails" value="before"><span>Before</span></label><label><input type="radio" name="tails" value="full"><span>Full</span></label><label><input type="radio" name="tails" value="softer"><span>Softer</span></label></span></div></section>
+<h2>Your Notes</h2><section><p>Paste this into the chat. You can leave stretches out.</p><textarea id="notes" rows="3" readonly aria-label="Your Notes" placeholder="Nothing noted yet"></textarea><button type="button" id="copy">Copy My Notes</button> <button type="button" id="undo">Remove Last Mark</button></section>
+<script>
+const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)], KEY = 'underwater-page-6', mmss = t => Math.floor(t / 60) + ':' + String(Math.floor(t % 60)).padStart(2, '0');
+let ctx = null, cur = null, job = 0, marks = [], bufs = {};
+const sec = n => $(`section[data-n="${n}"]`), vers = n => sec(n).dataset.v.split(','), ver = n => $(`input[name=v${n}]:checked`).value, at = c => Math.max(0, Math.min(c.len, c.from + ctx.currentTime - c.t0));
+async function clip(n, v) { const r = await fetch(`audio/${n}-${v}.wav`); if (!r.ok) throw Error('the server said ' + r.status); return ctx.decodeAudioData(await r.arrayBuffer()); }
+function show(n, t) { const s = sec(n); $('.strip input', s).value = t; $('output', s).textContent = mmss(t); }
+function halt() { if (!cur) return; const c = cur; cur = null; show(c.n, at(c)); c.src.forEach(s => { try { s.stop(); } catch (e) {} }); $('.play', sec(c.n)).textContent = 'Play'; }
+async function start(n, from) {
+  const me = ++job, b = $('.play', sec(n)); halt(); $$('.play').forEach(p => p.textContent = 'Play'); b.textContent = 'Loading'; $('#trouble').textContent = '';
+  try {
+    if (navigator.audioSession) navigator.audioSession.type = 'playback';
+    ctx ??= new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state !== 'running') await ctx.resume();
+    if (!bufs[n]) bufs = { [n]: await Promise.all(vers(n).map(v => clip(n, v))) };
+  } catch (e) { if (me === job) { b.textContent = 'Play'; $('#trouble').textContent = `Stretch ${n} did not load (${e.message || e}). Press Play again.`; } return; }
+  if (me !== job) return;
+  const len = Math.min(...bufs[n].map(q => q.duration)); if (from >= len - .1) from = 0;
+  const c = { n, from, len, t0: ctx.currentTime + .06, src: [], g: [] }, on = vers(n).indexOf(ver(n));
+  bufs[n].forEach((q, i) => { const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = q; g.gain.value = i === on ? 1 : 0; s.connect(g).connect(ctx.destination); s.start(c.t0, from); c.src.push(s); c.g.push(g); });
+  cur = c; b.textContent = 'Pause'; (function tick() { if (cur !== c) return; const t = at(c); if (t >= len - .02) { halt(); show(n, 0); return; } show(n, t); requestAnimationFrame(tick); })();
+}
+function flip(n) { if (!cur || cur.n !== n) return; const on = vers(n).indexOf(ver(n)); cur.g.forEach((g, i) => g.gain.setTargetAtTime(i === on ? 1 : 0, ctx.currentTime, .006)); }
+const picked = () => $$('input[name^=r]:checked, input[name=tails]:checked').map(e => [e.name, e.value]);
+function notes(save = true) { $('#notes').value = [...picked().map(([n, v]) => n === 'tails' ? 'tails ' + v : n.slice(1) + ' ' + v), ...marks].join(', '); if (save) try { localStorage.setItem(KEY, JSON.stringify({ picked: picked(), marks })); } catch (e) {} }
+$$('section[data-n]').forEach(s => {
+  const n = +s.dataset.n, pos = $('.strip input', s);
+  $('.play', s).addEventListener('click', () => { if (cur && cur.n === n) { job++; halt(); } else start(n, +pos.value); });
+  pos.addEventListener('input', () => { $('output', s).textContent = mmss(+pos.value); if (cur && cur.n === n) { job++; const t = +pos.value; halt(); show(n, t); pos.dataset.was = 1; } });
+  pos.addEventListener('change', () => { if (pos.dataset.was) { delete pos.dataset.was; start(n, +pos.value); } });
+  $$('.v input', s).forEach(e => e.addEventListener('change', () => flip(n)));
+  $('.mark', s).addEventListener('click', () => { marks.push(`${n} at ${mmss(+pos.value)} ${ver(n)}`); notes(); const b = $('.mark', s); b.textContent = 'Marked'; setTimeout(() => b.textContent = 'Mark This Spot', 1200); });
+});
+$$('input[name^=r], input[name=tails]').forEach(e => e.addEventListener('change', () => notes()));
+$('#plain').addEventListener('click', () => {
+  job++; halt(); $('#plain').textContent = 'Added Below Each Stretch';
+  $$('section[data-n]').forEach(s => {
+    if ($('.plain', s)) return; const d = document.createElement('div'); d.className = 'plain';
+    vers(+s.dataset.n).forEach(v => { const l = document.createElement('label'), a = document.createElement('audio'); l.textContent = $(`.v input[value=${v}] + span`, s).textContent; a.controls = true; a.preload = 'none'; a.src = `audio/${s.dataset.n}-${v}.wav`; l.append(a); d.append(l); }); s.append(d);
+  });
+});
+document.addEventListener('play', e => $$('audio').forEach(a => a !== e.target && a.pause()), true);
+$('#undo').addEventListener('click', () => { marks.pop(); notes(); });
+$('#copy').addEventListener('click', async () => { const b = $('#copy'), t = $('#notes'); let ok = false; try { await navigator.clipboard.writeText(t.value); ok = true; } catch (e) { t.select(); t.setSelectionRange(0, 9999); try { ok = document.execCommand('copy'); } catch (e) {} } b.textContent = ok ? 'Copied' : 'Select and Copy by Hand'; setTimeout(() => b.textContent = 'Copy My Notes', 2000); });
+try { const o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o) { marks = o.marks; o.picked.forEach(([n, v]) => { const e = $(`input[name="${n}"][value="${v}"]`); if (e) e.checked = true; }); } } catch (e) {}
+notes(false);
+</script>
+</body></html>
